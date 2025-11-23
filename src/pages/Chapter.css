@@ -1,0 +1,185 @@
+.chapter {
+  display: flex;
+  flex-direction: column;
+}
+
+.chapter-error {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px;
+  text-align: center;
+}
+
+.chapter__header {
+  padding: 32px 24px;
+  text-align: center;
+  border-radius: 16px;
+  margin-bottom: 24px;
+  color: white;
+}
+
+.chapter__header-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 40px;
+  background-color: rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+
+.chapter__title {
+  font-size: 28px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 12px;
+}
+
+.chapter__description {
+  font-size: 16px;
+  color: white;
+  opacity: 0.9;
+  margin-bottom: 24px;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.chapter__progress-card {
+  background-color: rgba(255, 255, 255, 0.2);
+  margin-bottom: 24px;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+}
+
+.chapter__progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.chapter__progress-label {
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.chapter__progress-percentage {
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.chapter__progress-bar-bg {
+  height: 8px;
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.chapter__progress-bar-fill {
+  height: 100%;
+  background-color: white;
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.chapter__completed-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.chapter__start-button {
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 24px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+}
+
+.chapter__start-button:hover {
+  transform: translateY(-2px);
+}
+
+.chapter__start-button:active {
+  transform: translateY(0);
+}
+
+.chapter__sections {
+  padding: 24px 0;
+}
+
+.chapter__sections-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--foreground);
+  margin-bottom: 16px;
+}
+
+.chapter__sections-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.chapter__section-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+}
+
+.chapter__section-number {
+  width: 40px;
+  height: 40px;
+  border-radius: 20px;
+  background-color: var(--medium-gray);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--foreground);
+  flex-shrink: 0;
+}
+
+.chapter__section-info {
+  flex: 1;
+}
+
+.chapter__section-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 4px;
+}
+
+.chapter__section-description {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 20px;
+}
+
+.chapter__section-card svg {
+  color: var(--text-secondary);
+  flex-shrink: 0;
+}
+

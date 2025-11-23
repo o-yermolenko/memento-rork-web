@@ -1,0 +1,21 @@
+:root {
+  --primary: #D97757;
+  --primary-dark: #B85A3A;
+  --primary-light: #F4A582;
+  --accent: #E8B47F;
+  --dark-bg: #0D0D0D;
+  --dark-card: #1A1A1A;
+  --dark-card-light: #252525;
+  --medium-gray: #3A3A3A;
+  --light-gray: #505050;
+  --background: #0D0D0D;
+  --foreground: #F5F5F5;
+  --white: #FFFFFF;
+  --border: #2A2A2A;
+  --text-secondary: #A0A0A0;
+  --text-muted: #6B6B6B;
+  --success: #4A9B7F;
+  --error: #C55A5A;
+  --warning: #D9A557;
+}
+

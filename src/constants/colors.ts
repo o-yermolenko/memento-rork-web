@@ -1,0 +1,21 @@
+export default {
+  primary: '#D97757',
+  primaryDark: '#B85A3A',
+  primaryLight: '#F4A582',
+  accent: '#E8B47F',
+  darkBg: '#0D0D0D',
+  darkCard: '#1A1A1A',
+  darkCardLight: '#252525',
+  mediumGray: '#3A3A3A',
+  lightGray: '#505050',
+  background: '#0D0D0D',
+  foreground: '#F5F5F5',
+  white: '#FFFFFF',
+  border: '#2A2A2A',
+  textSecondary: '#A0A0A0',
+  textMuted: '#6B6B6B',
+  success: '#4A9B7F',
+  error: '#C55A5A',
+  warning: '#D9A557',
+};
+

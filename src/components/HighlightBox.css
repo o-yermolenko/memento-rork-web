@@ -1,0 +1,29 @@
+.highlight-box {
+  background-color: var(--dark-card-light);
+  border-radius: 16px;
+  padding: 20px;
+  border: 1px solid var(--primary);
+  margin: 20px 0;
+}
+
+.highlight-box--success {
+  border-color: var(--success);
+}
+
+.highlight-box--warning {
+  border-color: var(--warning);
+}
+
+.highlight-box__title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 12px;
+}
+
+.highlight-box__content {
+  font-size: 16px;
+  color: var(--foreground);
+  line-height: 24px;
+}
+

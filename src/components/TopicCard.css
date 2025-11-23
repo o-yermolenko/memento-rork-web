@@ -1,0 +1,33 @@
+.topic-card {
+  display: flex;
+  flex-direction: row;
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+  gap: 12px;
+}
+
+.topic-card__emoji {
+  font-size: 28px;
+  margin-top: 2px;
+}
+
+.topic-card__content {
+  flex: 1;
+}
+
+.topic-card__title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 6px;
+}
+
+.topic-card__description {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 20px;
+}
+

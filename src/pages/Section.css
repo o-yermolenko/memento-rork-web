@@ -1,0 +1,105 @@
+.section-page {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 200px);
+}
+
+.section-error {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px;
+  text-align: center;
+}
+
+.section-page__header {
+  margin-bottom: 32px;
+}
+
+.section-page__title {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--foreground);
+  margin-bottom: 12px;
+}
+
+.section-page__description {
+  font-size: 18px;
+  color: var(--text-secondary);
+  line-height: 28px;
+}
+
+.section-page__content {
+  flex: 1;
+  margin-bottom: 48px;
+}
+
+.section-page__footer {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border);
+}
+
+.section-page__nav {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.section-page__nav-button {
+  padding: 12px 24px;
+  border-radius: 8px;
+  background-color: var(--dark-card);
+  color: var(--foreground);
+  border: 1px solid var(--border);
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.section-page__nav-button:hover {
+  background-color: var(--dark-card-light);
+  border-color: var(--primary);
+}
+
+.section-page__nav-button--primary {
+  background-color: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+
+.section-page__nav-button--primary:hover {
+  background-color: var(--primary-dark);
+}
+
+.section-page__complete-button {
+  padding: 14px 32px;
+  border-radius: 12px;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  align-self: flex-start;
+}
+
+.section-page__complete-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.section-page__completed-badge {
+  padding: 12px 24px;
+  border-radius: 12px;
+  background-color: var(--success);
+  opacity: 0.2;
+  color: var(--success);
+  font-size: 14px;
+  font-weight: 600;
+  align-self: flex-start;
+}
+
