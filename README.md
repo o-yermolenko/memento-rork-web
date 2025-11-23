@@ -1,4 +1,4 @@
-# Mementa Wellness Platform - Web App
+# Memento Rork Web - Wellness Platform
 
 A web application version of the Mementa Wellness Platform, built with React, TypeScript, and Vite.
 
