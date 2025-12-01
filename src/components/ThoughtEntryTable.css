@@ -1,0 +1,236 @@
+.thought-entry-table-container {
+  background-color: var(--dark-card);
+  border-radius: 16px;
+  padding: 20px;
+  border: 1px solid var(--border);
+}
+
+.thought-entry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.thought-entry-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin: 0;
+}
+
+.thought-entry-add-btn {
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.thought-entry-add-btn:hover {
+  opacity: 0.9;
+}
+
+.thought-entry-empty {
+  padding: 32px;
+  text-align: center;
+}
+
+.thought-entry-empty p {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.thought-entry-table-wrapper {
+  overflow-x: auto;
+}
+
+.thought-entry-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.thought-entry-table thead {
+  background-color: var(--medium-gray);
+}
+
+.thought-entry-table th {
+  padding: 12px;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--foreground);
+  border-right: 1px solid var(--border);
+}
+
+.thought-entry-table th:last-child {
+  border-right: none;
+  text-align: center;
+  width: 80px;
+}
+
+.thought-entry-table td {
+  padding: 12px;
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  border-top: 1px solid var(--border);
+  vertical-align: top;
+}
+
+.thought-entry-table td:last-child {
+  text-align: center;
+}
+
+.thought-entry-reframed {
+  color: var(--success);
+  font-weight: 500;
+}
+
+.thought-entry-delete-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  color: var(--error);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.2s;
+}
+
+.thought-entry-delete-btn:hover {
+  opacity: 0.7;
+}
+
+.thought-entry-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.thought-entry-modal {
+  background-color: var(--background);
+  border-radius: 16px;
+  max-width: 600px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.thought-entry-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.thought-entry-modal-header h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin: 0;
+}
+
+.thought-entry-modal-close {
+  background: none;
+  border: none;
+  font-size: 28px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  padding: 0;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s;
+}
+
+.thought-entry-modal-close:hover {
+  color: var(--foreground);
+}
+
+.thought-entry-modal-content {
+  padding: 20px;
+}
+
+.thought-entry-field {
+  margin-bottom: 20px;
+}
+
+.thought-entry-field label {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 4px;
+}
+
+.thought-entry-helper {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.thought-entry-field textarea {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 16px;
+  color: var(--foreground);
+  background-color: var(--dark-card);
+  font-family: inherit;
+  resize: vertical;
+}
+
+.thought-entry-field textarea::placeholder {
+  color: var(--text-secondary);
+}
+
+.thought-entry-field textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.thought-entry-save-btn {
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  padding: 16px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  width: 100%;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.thought-entry-save-btn:hover {
+  opacity: 0.9;
+}
+

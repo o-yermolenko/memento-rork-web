@@ -1,0 +1,184 @@
+.affirmation-tracker-container {
+  background-color: var(--dark-card);
+  border-radius: 16px;
+  padding: 24px;
+  border: 1px solid var(--border);
+}
+
+.affirmation-tracker-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  color: var(--primary);
+}
+
+.affirmation-tracker-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin: 0;
+}
+
+.affirmation-tracker-add-btn {
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  width: 100%;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: opacity 0.2s;
+}
+
+.affirmation-tracker-add-btn:hover {
+  opacity: 0.9;
+}
+
+.affirmation-tracker-input-container {
+  margin-bottom: 20px;
+}
+
+.affirmation-tracker-input {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  font-size: 16px;
+  color: var(--foreground);
+  width: 100%;
+  border: 1px solid var(--border);
+  font-family: inherit;
+  resize: vertical;
+}
+
+.affirmation-tracker-input::placeholder {
+  color: var(--text-secondary);
+}
+
+.affirmation-tracker-input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.affirmation-tracker-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.affirmation-tracker-action-btn {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: opacity 0.2s;
+}
+
+.affirmation-tracker-cancel-btn {
+  background-color: var(--dark-card-light);
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+}
+
+.affirmation-tracker-cancel-btn:hover {
+  opacity: 0.8;
+}
+
+.affirmation-tracker-save-btn {
+  background-color: var(--primary);
+  color: white;
+}
+
+.affirmation-tracker-save-btn:hover {
+  opacity: 0.9;
+}
+
+.affirmation-tracker-entries {
+  margin-top: 8px;
+}
+
+.affirmation-tracker-entries-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 16px;
+  margin-top: 0;
+}
+
+.affirmation-tracker-entries-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.affirmation-entry-card {
+  background-color: var(--primary-light);
+  border-left: 4px solid var(--primary);
+  border-radius: 8px;
+  padding: 16px;
+  position: relative;
+}
+
+.affirmation-entry-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  color: var(--primary);
+}
+
+.affirmation-entry-date {
+  font-size: 12px;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.affirmation-entry-text {
+  font-size: 16px;
+  color: var(--foreground);
+  line-height: 24px;
+  font-style: italic;
+  padding-right: 32px;
+  margin: 0;
+}
+
+.affirmation-entry-delete-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 8px;
+  background: none;
+  border: none;
+  color: var(--error);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.2s;
+}
+
+.affirmation-entry-delete-btn:hover {
+  opacity: 0.7;
+}
+
+.affirmation-tracker-empty {
+  text-align: center;
+  padding: 24px 0;
+}
+
+.affirmation-tracker-empty p {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin: 0;
+}
+

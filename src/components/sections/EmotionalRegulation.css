@@ -1,0 +1,797 @@
+/* Emotional Regulation Section Styles */
+
+.emotional-regulation-content {
+  width: 100%;
+}
+
+.commitment-section {
+  margin-top: 16px;
+}
+
+.commitment-prompt {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 12px;
+}
+
+.commitment-input {
+  width: 100%;
+  background-color: var(--dark-card-light);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 15px;
+  color: var(--foreground);
+  min-height: 100px;
+  border: 1px solid var(--border);
+  font-family: inherit;
+  resize: vertical;
+}
+
+.commitment-input::placeholder {
+  color: var(--text-secondary);
+}
+
+/* Window Zone Card */
+.window-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.window-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.window-zone {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0;
+}
+
+.window-position-badge {
+  background-color: var(--primary);
+  border-radius: 12px;
+  padding: 6px 12px;
+}
+
+.window-position-text {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--background);
+}
+
+.window-description {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin-bottom: 12px;
+  font-style: italic;
+}
+
+.window-symptoms-box {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.window-symptoms-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.window-symptom-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 6px;
+  gap: 8px;
+}
+
+.window-symptom-bullet {
+  font-size: 14px;
+  color: var(--primary);
+  margin-top: 2px;
+}
+
+.window-symptom-text {
+  flex: 1;
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+}
+
+.window-what-happens {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.window-what-happens-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.window-what-happens-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Neuroscience Card */
+.neuroscience-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.neuroscience-concept {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 8px 0;
+}
+
+.neuroscience-explanation {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin-bottom: 12px;
+}
+
+.neuroscience-meaning {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.neuroscience-meaning-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.neuroscience-meaning-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Dysregulation Sign Card */
+.sign-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.sign-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.sign-icon {
+  font-size: 24px;
+}
+
+.sign-category {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0;
+}
+
+.sign-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 8px;
+  gap: 8px;
+}
+
+.sign-bullet {
+  font-size: 14px;
+  color: var(--primary);
+  margin-top: 2px;
+}
+
+.sign-text {
+  flex: 1;
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+}
+
+/* RAIN Step Card */
+.rain-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.rain-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.rain-letter {
+  width: 40px;
+  height: 40px;
+  border-radius: 20px;
+  background-color: var(--primary);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.rain-letter-text {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--background);
+}
+
+.rain-title-box {
+  flex: 1;
+}
+
+.rain-step {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 4px 0;
+}
+
+.rain-description {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin: 0;
+}
+
+.rain-how-to {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.rain-how-to-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.rain-how-to-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+.rain-example {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.rain-example-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.rain-example-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  font-style: italic;
+  margin: 0;
+}
+
+/* Regulation Strategy Card */
+.strategy-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.strategy-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  gap: 12px;
+}
+
+.strategy-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  flex: 1;
+  margin: 0;
+}
+
+.strategy-time-badge {
+  background-color: var(--primary);
+  border-radius: 12px;
+  padding: 6px 12px;
+  flex-shrink: 0;
+}
+
+.strategy-time-text {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--background);
+}
+
+.strategy-section {
+  margin-bottom: 12px;
+}
+
+.strategy-section-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.strategy-section-text {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin: 0;
+}
+
+.strategy-best-for {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.strategy-best-for-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.strategy-best-for-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Co-Regulation Card */
+.co-reg-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.co-reg-method {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 8px 0;
+}
+
+.co-reg-description {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin-bottom: 12px;
+}
+
+.co-reg-why {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.co-reg-why-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.co-reg-why-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+.co-reg-say {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.co-reg-say-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.co-reg-say-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  font-style: italic;
+  margin: 0;
+}
+
+/* Long-Term Practice Card */
+.long-term-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.long-term-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+  gap: 12px;
+}
+
+.long-term-practice {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  flex: 1;
+  margin: 0;
+}
+
+.long-term-frequency-badge {
+  background-color: var(--primary);
+  border-radius: 12px;
+  padding: 6px 12px;
+  flex-shrink: 0;
+}
+
+.long-term-frequency-text {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--background);
+}
+
+.long-term-section {
+  margin-bottom: 12px;
+}
+
+.long-term-section-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.long-term-section-text {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin: 0;
+}
+
+.long-term-start {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.long-term-start-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.long-term-start-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Regulation Myth Card */
+.myth-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.myth-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.myth-icon {
+  font-size: 20px;
+  margin-top: 2px;
+}
+
+.myth-title {
+  flex: 1;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--foreground);
+  line-height: 24px;
+  margin: 0;
+}
+
+.myth-fails {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin-bottom: 12px;
+}
+
+.myth-truth {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.myth-truth-icon {
+  font-size: 20px;
+  color: var(--success);
+  margin-top: 2px;
+}
+
+.myth-truth-content {
+  flex: 1;
+}
+
+.myth-truth-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.myth-truth-text {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin: 0;
+}
+
+/* Toolkit Exercise */
+.toolkit-card {
+  background-color: var(--dark-card);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 24px;
+  border: 1px solid var(--border);
+}
+
+.toolkit-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 16px 0;
+  text-align: center;
+}
+
+.toolkit-section {
+  margin-bottom: 20px;
+}
+
+.toolkit-section:last-child {
+  margin-bottom: 0;
+}
+
+.toolkit-label {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 8px;
+}
+
+.toolkit-input {
+  width: 100%;
+  background-color: var(--dark-card-light);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 15px;
+  color: var(--foreground);
+  min-height: 80px;
+  border: 1px solid var(--border);
+  font-family: inherit;
+  resize: vertical;
+}
+
+.toolkit-input::placeholder {
+  color: var(--text-secondary);
+}
+
+/* Relationship Regulation Card */
+.relationship-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.relationship-situation {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 12px 0;
+}
+
+.relationship-dysregulated {
+  margin-bottom: 12px;
+}
+
+.relationship-label-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.relationship-icon {
+  font-size: 16px;
+}
+
+.relationship-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.relationship-text {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  font-style: italic;
+  margin: 0;
+}
+
+.relationship-regulated {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.relationship-text-regulated {
+  font-size: 15px;
+  color: var(--success);
+  line-height: 22px;
+  font-style: italic;
+  margin: 0;
+}
+
+.relationship-impact {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.relationship-impact-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.relationship-impact-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* When to Seek Help Card */
+.help-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.help-sign {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 8px 0;
+}
+
+.help-description {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin-bottom: 12px;
+}
+
+.help-action {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.help-action-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.help-action-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .strategy-header,
+  .long-term-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .strategy-time-badge,
+  .long-term-frequency-badge {
+    align-self: flex-start;
+  }
+}
+

@@ -1,0 +1,1199 @@
+/* Productivity Strategies Section Styles */
+
+.productivity-strategies-content {
+  width: 100%;
+}
+
+.commitment-section {
+  margin-top: 16px;
+}
+
+.commitment-prompt {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 12px;
+}
+
+.commitment-input {
+  width: 100%;
+  background-color: var(--dark-card-light);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 15px;
+  color: var(--foreground);
+  min-height: 100px;
+  border: 1px solid var(--border);
+  font-family: inherit;
+  resize: vertical;
+}
+
+.commitment-input::placeholder {
+  color: var(--text-secondary);
+}
+
+/* Eisenhower Quadrant Card */
+.quadrant-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.quadrant-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.quadrant-number {
+  width: 36px;
+  height: 36px;
+  border-radius: 18px;
+  background-color: var(--primary);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.quadrant-number-text {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--background);
+}
+
+.quadrant-title-box {
+  flex: 1;
+}
+
+.quadrant-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 4px 0;
+}
+
+.quadrant-description {
+  font-size: 14px;
+  color: var(--text-secondary);
+  font-style: italic;
+  margin: 0;
+}
+
+.quadrant-action {
+  background-color: var(--primary);
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.quadrant-action-text {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--background);
+}
+
+.quadrant-examples {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.quadrant-examples-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.quadrant-example-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 6px;
+  gap: 8px;
+}
+
+.quadrant-example-bullet {
+  font-size: 14px;
+  color: var(--primary);
+  margin-top: 2px;
+}
+
+.quadrant-example-text {
+  flex: 1;
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+}
+
+.quadrant-goal {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.quadrant-goal-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.quadrant-goal-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Deep Work Card */
+.deep-work-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.deep-work-principle {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 12px 0;
+}
+
+.deep-work-section {
+  margin-bottom: 12px;
+}
+
+.deep-work-section-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+}
+
+.deep-work-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 6px;
+  gap: 8px;
+}
+
+.deep-work-bullet {
+  font-size: 14px;
+  color: var(--primary);
+  margin-top: 2px;
+}
+
+.deep-work-text {
+  flex: 1;
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+.deep-work-results {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.deep-work-results-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.deep-work-results-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Rule Card */
+.rule-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.rule-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.rule-number {
+  width: 32px;
+  height: 32px;
+  border-radius: 16px;
+  background-color: var(--primary);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.rule-number-text {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--background);
+}
+
+.rule-title {
+  flex: 1;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0;
+}
+
+.rule-description {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin-bottom: 12px;
+}
+
+.rule-how-to {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.rule-how-to-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.rule-how-to-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Ivy Lee Card */
+.ivy-lee-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.ivy-lee-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.ivy-lee-number {
+  width: 32px;
+  height: 32px;
+  border-radius: 16px;
+  background-color: var(--primary);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.ivy-lee-number-text {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--background);
+}
+
+.ivy-lee-instruction {
+  flex: 1;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--foreground);
+  line-height: 24px;
+  margin: 0;
+}
+
+.ivy-lee-why {
+  margin-bottom: 12px;
+}
+
+.ivy-lee-why-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.ivy-lee-why-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+.ivy-lee-detail {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.ivy-lee-detail-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Pomodoro Card */
+.pomodoro-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.pomodoro-component {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 8px 0;
+}
+
+.pomodoro-description {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin-bottom: 12px;
+}
+
+.pomodoro-why {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.pomodoro-why-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.pomodoro-why-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Variation Card */
+.variation-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.variation-name {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 6px 0;
+}
+
+.variation-description {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin-bottom: 12px;
+}
+
+.variation-best-for {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.variation-best-for-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.variation-best-for-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Frog Card */
+.frog-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.frog-principle {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 8px 0;
+}
+
+.frog-description {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin-bottom: 12px;
+}
+
+.frog-how-to {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.frog-how-to-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.frog-how-to-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Two Minute Rule Card */
+.two-min-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.two-min-scenario {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 12px 0;
+}
+
+.two-min-action {
+  background-color: var(--primary);
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.two-min-action-text {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--background);
+}
+
+.two-min-examples {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.two-min-examples-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.two-min-example-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 6px;
+  gap: 8px;
+}
+
+.two-min-example-bullet {
+  font-size: 14px;
+  color: var(--primary);
+  margin-top: 2px;
+}
+
+.two-min-example-text {
+  flex: 1;
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+}
+
+.two-min-why {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.two-min-why-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.two-min-why-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Batching Card */
+.batch-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.batch-type {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 12px 0;
+}
+
+.batch-section {
+  margin-bottom: 12px;
+}
+
+.batch-section-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.batch-section-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+.batch-time-saved {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.batch-time-saved-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.batch-time-saved-text {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--success);
+  line-height: 20px;
+  margin: 0;
+}
+
+.batch-implementation {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--primary);
+}
+
+.batch-implementation-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.batch-implementation-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Pareto Card */
+.pareto-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.pareto-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.pareto-number {
+  width: 32px;
+  height: 32px;
+  border-radius: 16px;
+  background-color: var(--primary);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.pareto-number-text {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--background);
+}
+
+.pareto-title {
+  flex: 1;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0;
+}
+
+.pareto-action {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin-bottom: 12px;
+}
+
+.pareto-why {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.pareto-why-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.pareto-why-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Implementation Intention Card */
+.intention-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.intention-format {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.intention-format-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.intention-format-text {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--primary);
+  line-height: 24px;
+  margin: 0;
+}
+
+.intention-examples {
+  margin-bottom: 12px;
+}
+
+.intention-examples-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.intention-example {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin-bottom: 6px;
+}
+
+.intention-why {
+  margin-bottom: 12px;
+}
+
+.intention-why-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.intention-why-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+.intention-how-to {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.intention-how-to-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.intention-how-to-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Say No Card */
+.say-no-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.say-no-request {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 12px 0;
+}
+
+.say-no-response {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.say-no-response-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.say-no-response-text {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--success);
+  line-height: 22px;
+  font-style: italic;
+  margin: 0;
+}
+
+.say-no-alternative {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--primary);
+}
+
+.say-no-alternative-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.say-no-alternative-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Productivity Killer Card */
+.killer-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.killer-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 12px 0;
+}
+
+.killer-cost {
+  margin-bottom: 12px;
+}
+
+.killer-cost-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.killer-cost-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+.killer-solution {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.killer-solution-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.killer-solution-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* System Card */
+.system-card {
+  background-color: var(--dark-card);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 24px;
+  border: 1px solid var(--border);
+}
+
+.system-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 16px 0;
+  text-align: center;
+}
+
+.system-section {
+  margin-bottom: 20px;
+}
+
+.system-section:last-child {
+  margin-bottom: 0;
+}
+
+.system-label {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 8px;
+}
+
+.system-input {
+  width: 100%;
+  background-color: var(--dark-card-light);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 15px;
+  color: var(--foreground);
+  min-height: 80px;
+  border: 1px solid var(--border);
+  font-family: inherit;
+  resize: vertical;
+}
+
+.system-input::placeholder {
+  color: var(--text-secondary);
+}
+
+/* Week Challenge Card */
+.week-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.week-number {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 6px 0;
+}
+
+.week-focus {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin: 0 0 12px 0;
+}
+
+.week-section {
+  margin-bottom: 12px;
+}
+
+.week-section-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.week-section-text {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin: 0;
+}
+
+.week-success {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.week-success-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.week-success-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Metric Card */
+.metric-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.metric-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 12px 0;
+}
+
+.metric-section {
+  margin-bottom: 10px;
+}
+
+.metric-section-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.metric-section-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+.metric-target {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.metric-target-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.metric-target-text {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--success);
+  line-height: 22px;
+  margin: 0;
+}
+
+.metric-insight {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.metric-insight-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.metric-insight-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Advanced Card */
+.advanced-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.advanced-concept {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 8px 0;
+}
+
+.advanced-explanation {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin-bottom: 12px;
+}
+
+.advanced-examples {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.advanced-examples-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.advanced-example-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 6px;
+  gap: 8px;
+}
+
+.advanced-example-bullet {
+  font-size: 14px;
+  color: var(--primary);
+  margin-top: 2px;
+}
+
+.advanced-example-text {
+  flex: 1;
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .quadrant-header,
+  .rule-header,
+  .ivy-lee-header,
+  .pareto-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .quadrant-number,
+  .rule-number,
+  .ivy-lee-number,
+  .pareto-number {
+    align-self: flex-start;
+    margin-bottom: 8px;
+  }
+}
+

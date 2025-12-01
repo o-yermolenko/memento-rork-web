@@ -1,0 +1,1048 @@
+.part1-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 16px;
+}
+
+.paragraph {
+  font-size: 16px;
+  color: var(--foreground);
+  line-height: 26px;
+  margin-bottom: 12px;
+}
+
+/* Feature List */
+.feature-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.feature-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.feature-list .icon {
+  font-size: 20px;
+  flex-shrink: 0;
+  width: 24px;
+  text-align: center;
+}
+
+.feature-list li div {
+  flex: 1;
+  font-size: 16px;
+  color: var(--foreground);
+  line-height: 24px;
+}
+
+.feature-list li strong {
+  font-weight: 600;
+  color: var(--foreground);
+}
+
+/* Numbered List */
+.numbered-list {
+  padding-left: 24px;
+  margin: 16px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.numbered-list li {
+  font-size: 16px;
+  color: var(--foreground);
+  line-height: 24px;
+  margin-bottom: 8px;
+}
+
+.numbered-list li strong {
+  font-weight: 600;
+  color: var(--foreground);
+}
+
+/* Voice Comparison Card */
+.voice-comparison-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.voice-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.voice-indicator {
+  width: 4px;
+  flex-shrink: 0;
+  border-radius: 2px;
+  min-height: 50px;
+  align-self: stretch;
+}
+
+.voice-indicator--critic {
+  background-color: #ef4444;
+}
+
+.voice-indicator--coach {
+  background-color: #10b981;
+}
+
+.voice-content {
+  flex: 1;
+}
+
+.voice-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+}
+
+.voice-text {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  font-style: italic;
+}
+
+.voice-text--coach {
+  font-weight: 500;
+}
+
+.voice-arrow {
+  font-size: 24px;
+  color: var(--primary);
+  text-align: center;
+  margin: 10px 0;
+}
+
+/* Talk Type Card */
+.talk-type-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.talk-type-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.talk-type-description {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin-bottom: 12px;
+}
+
+.talk-type-example {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 8px;
+  border-left: 3px solid #ef4444;
+}
+
+.talk-type-example-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.talk-type-example-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  font-style: italic;
+}
+
+.talk-type-reframe {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid #10b981;
+}
+
+.talk-type-reframe-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.talk-type-reframe-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+}
+
+/* Reframing Step Card */
+.reframing-step-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.reframing-header {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.reframing-number {
+  width: 36px;
+  height: 36px;
+  border-radius: 18px;
+  background-color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--background);
+}
+
+.reframing-content {
+  flex: 1;
+}
+
+.reframing-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 4px;
+}
+
+.reframing-description {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+}
+
+.reframing-example {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid #10b981;
+}
+
+.reframing-example-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.reframing-example-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  font-style: italic;
+}
+
+/* Example Thought Card */
+.example-thought-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.thought-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.thought-indicator {
+  width: 4px;
+  flex-shrink: 0;
+  border-radius: 2px;
+  min-height: 20px;
+  align-self: stretch;
+}
+
+.thought-indicator--negative {
+  background-color: #ef4444;
+}
+
+.thought-indicator--positive {
+  background-color: #10b981;
+}
+
+.thought-text {
+  flex: 1;
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+}
+
+.thought-text--positive {
+  font-weight: 500;
+}
+
+.thought-arrow {
+  font-size: 24px;
+  color: var(--primary);
+  text-align: center;
+  margin: 8px 0;
+}
+
+/* Evidence Gathering Card */
+.evidence-card {
+  background-color: var(--dark-card);
+  border-radius: 12px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  margin-top: 12px;
+}
+
+.evidence-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 12px;
+}
+
+.evidence-prompt {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin-bottom: 12px;
+}
+
+.evidence-input {
+  width: 100%;
+  background-color: var(--dark-card-light);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 15px;
+  color: var(--foreground);
+  margin-bottom: 10px;
+  border: 1px solid var(--border);
+  font-family: inherit;
+}
+
+.evidence-input::placeholder {
+  color: var(--text-secondary);
+  opacity: 0.7;
+}
+
+.evidence-input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.evidence-note {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 20px;
+  margin-top: 8px;
+  font-style: italic;
+}
+
+/* Principle Card */
+.principle-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.principle-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.principle-description {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin-bottom: 12px;
+}
+
+.principle-comparison {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.principle-weak {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid #ef4444;
+}
+
+.principle-strong {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid #10b981;
+}
+
+.principle-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.principle-weak-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  font-style: italic;
+}
+
+.principle-strong-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  font-weight: 500;
+}
+
+/* Affirmation Category Section */
+.affirmation-category-section {
+  background-color: var(--dark-card);
+  border-radius: 12px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  margin-bottom: 16px;
+}
+
+.category-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 12px;
+}
+
+.affirmation-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.affirmation-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 10px;
+  gap: 8px;
+}
+
+.affirmation-bullet {
+  font-size: 14px;
+  color: var(--primary);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.affirmation-text {
+  flex: 1;
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+}
+
+/* Exercise Placeholder */
+.exercise-placeholder {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 32px;
+  text-align: center;
+  border: 1px dashed var(--border);
+  margin-top: 12px;
+}
+
+.exercise-placeholder p {
+  font-size: 16px;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* ============================================================================
+   Gratitude Section Styles
+   ============================================================================ */
+
+/* Benefit Cards */
+.benefit-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.benefit-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.benefit-icon {
+  font-size: 24px;
+}
+
+.benefit-category {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0;
+}
+
+.benefit-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.benefit-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 8px;
+  gap: 8px;
+}
+
+.benefit-bullet {
+  font-size: 14px;
+  color: var(--primary);
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+.benefit-text {
+  flex: 1;
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+}
+
+/* Gratitude Comparison Cards */
+.gratitude-comparison-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.comparison-header {
+  display: flex;
+  gap: 12px;
+}
+
+.comparison-emoji {
+  font-size: 24px;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.comparison-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.comparison-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.comparison-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  flex-shrink: 0;
+}
+
+.comparison-generic {
+  flex: 1;
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 20px;
+  font-style: italic;
+}
+
+.comparison-arrow {
+  font-size: 20px;
+  color: var(--primary);
+  text-align: center;
+}
+
+.comparison-specific {
+  flex: 1;
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  font-weight: 500;
+}
+
+/* Gratitude Practice Cards */
+.gratitude-practice-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.practice-header {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.practice-number {
+  width: 36px;
+  height: 36px;
+  border-radius: 18px;
+  background-color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--background);
+  flex-shrink: 0;
+}
+
+.practice-content {
+  flex: 1;
+}
+
+.practice-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin: 0 0 4px 0;
+}
+
+.practice-description {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin: 0;
+}
+
+.practice-tip {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.practice-tip-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.practice-tip-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin-left: 8px;
+}
+
+/* Gratitude Journal Exercise */
+.gratitude-journal-card {
+  background-color: var(--dark-card);
+  border-radius: 12px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  margin-top: 12px;
+}
+
+.journal-section {
+  margin-bottom: 20px;
+}
+
+.journal-section:last-child {
+  margin-bottom: 0;
+}
+
+.journal-label {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 8px;
+}
+
+.journal-input {
+  width: 100%;
+  background-color: var(--dark-card-light);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 15px;
+  color: var(--foreground);
+  border: 1px solid var(--border);
+  font-family: inherit;
+  resize: vertical;
+}
+
+.journal-input::placeholder {
+  color: var(--text-secondary);
+}
+
+.journal-input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+/* Comparison Trait Cards */
+.comparison-trait-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.trait-type-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 12px 0;
+}
+
+.trait-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.trait-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 8px;
+  gap: 8px;
+}
+
+.trait-bullet {
+  font-size: 14px;
+  color: var(--primary);
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+.trait-text {
+  flex: 1;
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+}
+
+/* Self-Appreciation Cards */
+.self-appreciation-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.self-appreciation-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.self-appreciation-emoji {
+  font-size: 24px;
+}
+
+.self-appreciation-category {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0;
+}
+
+.self-appreciation-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.self-appreciation-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 8px;
+  gap: 8px;
+}
+
+.self-appreciation-bullet {
+  font-size: 14px;
+  color: var(--primary);
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+.self-appreciation-text {
+  flex: 1;
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+}
+
+/* Self-Appreciation Exercise */
+.self-appreciation-exercise {
+  background-color: var(--dark-card);
+  border-radius: 12px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  margin-top: 12px;
+}
+
+.exercise-section {
+  margin-bottom: 20px;
+}
+
+.exercise-section:last-child {
+  margin-bottom: 0;
+}
+
+.exercise-label {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 8px;
+}
+
+.exercise-input {
+  width: 100%;
+  background-color: var(--dark-card-light);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 15px;
+  color: var(--foreground);
+  border: 1px solid var(--border);
+  font-family: inherit;
+  resize: vertical;
+}
+
+.exercise-input::placeholder {
+  color: var(--text-secondary);
+}
+
+.exercise-input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+/* Integrated Example Cards */
+.integrated-example-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.integrated-row {
+  margin-bottom: 12px;
+}
+
+.integrated-row:last-of-type {
+  margin-bottom: 0;
+}
+
+.integrated-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  display: block;
+  margin-bottom: 4px;
+}
+
+.integrated-text {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  font-style: italic;
+  margin: 0;
+}
+
+.integrated-why {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+  margin-top: 12px;
+}
+
+.integrated-why-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  display: block;
+  margin-bottom: 4px;
+}
+
+.integrated-why-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Prompt Cards */
+.prompt-card {
+  display: flex;
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 10px;
+  border: 1px solid var(--border);
+  gap: 12px;
+  align-items: center;
+}
+
+.prompt-emoji {
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+.prompt-text {
+  flex: 1;
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin: 0;
+}
+
+/* Advanced Practice Cards */
+.advanced-practice-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.advanced-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  gap: 12px;
+}
+
+.advanced-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin: 0;
+  flex: 1;
+}
+
+.frequency-badge {
+  background-color: var(--primary);
+  border-radius: 12px;
+  padding: 6px 12px;
+  flex-shrink: 0;
+}
+
+.frequency-text {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--background);
+}
+
+.advanced-description {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin: 0;
+}
+
+/* Checklist Style */
+.checklist {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.checklist li {
+  font-size: 16px;
+  color: var(--foreground);
+  line-height: 24px;
+  margin-bottom: 8px;
+  padding-left: 0;
+}
+
+/* Commitment Card */
+.commitment-card {
+  background-color: var(--dark-card);
+  border-radius: 12px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  margin-top: 12px;
+}
+
+.commitment-prompt {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 12px;
+}
+
+.commitment-input {
+  width: 100%;
+  background-color: var(--dark-card-light);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 15px;
+  color: var(--foreground);
+  border: 1px solid var(--border);
+  font-family: inherit;
+  resize: vertical;
+}
+
+.commitment-input::placeholder {
+  color: var(--text-secondary);
+}
+
+.commitment-input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+

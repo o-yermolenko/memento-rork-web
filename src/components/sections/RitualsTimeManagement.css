@@ -1,0 +1,893 @@
+/* Rituals & Time Management Section Styles */
+
+.rituals-time-management-content {
+  width: 100%;
+}
+
+.commitment-section {
+  margin-top: 16px;
+}
+
+.commitment-prompt {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 12px;
+}
+
+.commitment-input {
+  width: 100%;
+  background-color: var(--dark-card-light);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 15px;
+  color: var(--foreground);
+  min-height: 100px;
+  border: 1px solid var(--border);
+  font-family: inherit;
+  resize: vertical;
+}
+
+.commitment-input::placeholder {
+  color: var(--text-secondary);
+}
+
+/* Comparison Card */
+.comparison-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.comparison-type {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 12px 0;
+}
+
+.comparison-section {
+  margin-bottom: 10px;
+}
+
+.comparison-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.comparison-text {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin: 0;
+}
+
+.comparison-feeling {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  margin-top: 8px;
+  border-left: 3px solid var(--primary);
+}
+
+.comparison-feeling-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.comparison-feeling-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  font-style: italic;
+  margin: 0;
+}
+
+/* Ritual Card (Morning & Evening) */
+.ritual-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.ritual-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  gap: 12px;
+}
+
+.ritual-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  flex: 1;
+  margin: 0;
+}
+
+.ritual-duration-badge {
+  background-color: var(--primary);
+  border-radius: 12px;
+  padding: 6px 12px;
+  flex-shrink: 0;
+}
+
+.ritual-duration-text {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--background);
+}
+
+.ritual-components {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.ritual-components-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.ritual-component-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 6px;
+  gap: 8px;
+}
+
+.ritual-component-bullet {
+  font-size: 14px;
+  color: var(--primary);
+  margin-top: 2px;
+}
+
+.ritual-component-text {
+  flex: 1;
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+}
+
+.ritual-benefits {
+  margin-bottom: 12px;
+}
+
+.ritual-benefits-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.ritual-benefits-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+.ritual-best-for {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.ritual-best-for-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.ritual-best-for-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Transition Ritual Card */
+.transition-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.transition-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  gap: 12px;
+}
+
+.transition-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--primary);
+  flex: 1;
+  margin: 0;
+}
+
+.transition-duration-badge {
+  background-color: var(--primary);
+  border-radius: 12px;
+  padding: 4px 10px;
+  flex-shrink: 0;
+}
+
+.transition-duration-text {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--background);
+}
+
+.transition-ritual {
+  margin-bottom: 12px;
+}
+
+.transition-ritual-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.transition-ritual-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+.transition-why {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.transition-why-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.transition-why-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Time Block Card */
+.block-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.block-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 6px 0;
+}
+
+.block-timing {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+  font-style: italic;
+}
+
+.block-section {
+  margin-bottom: 12px;
+}
+
+.block-section-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.block-section-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+.block-example {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.block-example-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.block-example-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Say No Card */
+.say-no-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.say-no-situation {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 12px 0;
+}
+
+.say-no-response {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.say-no-response-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.say-no-response-text {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--success);
+  line-height: 22px;
+  font-style: italic;
+  margin: 0;
+}
+
+.say-no-why {
+  margin-bottom: 12px;
+}
+
+.say-no-why-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.say-no-why-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+.say-no-alternative {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--primary);
+}
+
+.say-no-alternative-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.say-no-alternative-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Weekly Structure Card */
+.weekly-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.weekly-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  gap: 12px;
+}
+
+.weekly-day {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0;
+}
+
+.weekly-energy-badge {
+  background-color: var(--text-secondary);
+  border-radius: 12px;
+  padding: 4px 10px;
+  flex-shrink: 0;
+}
+
+.weekly-energy-text {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--background);
+}
+
+.weekly-theme {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin: 0 0 12px 0;
+}
+
+.weekly-section {
+  margin-bottom: 12px;
+}
+
+.weekly-section-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.weekly-section-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+.weekly-rituals {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.weekly-rituals-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.weekly-rituals-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Mistake Card */
+.mistake-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.mistake-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.mistake-icon {
+  font-size: 20px;
+  margin-top: 2px;
+}
+
+.mistake-title {
+  flex: 1;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--foreground);
+  line-height: 24px;
+  margin: 0;
+}
+
+.mistake-problem {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin-bottom: 12px;
+}
+
+.mistake-solution {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.mistake-solution-icon {
+  font-size: 20px;
+  color: var(--success);
+  margin-top: 2px;
+}
+
+.mistake-solution-content {
+  flex: 1;
+}
+
+.mistake-solution-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.mistake-solution-text {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin: 0;
+}
+
+/* Ritual System Exercise */
+.system-card {
+  background-color: var(--dark-card);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 24px;
+  border: 1px solid var(--border);
+}
+
+.system-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 16px 0;
+  text-align: center;
+}
+
+.system-section {
+  margin-bottom: 20px;
+}
+
+.system-section:last-child {
+  margin-bottom: 0;
+}
+
+.system-label {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 8px;
+}
+
+.system-input {
+  width: 100%;
+  background-color: var(--dark-card-light);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 15px;
+  color: var(--foreground);
+  min-height: 80px;
+  border: 1px solid var(--border);
+  font-family: inherit;
+  resize: vertical;
+}
+
+.system-input::placeholder {
+  color: var(--text-secondary);
+}
+
+/* Challenge Phase Card */
+.challenge-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.challenge-phase {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 12px 0;
+}
+
+.challenge-section {
+  margin-bottom: 12px;
+}
+
+.challenge-section-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.challenge-section-text {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin: 0;
+}
+
+.challenge-success {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.challenge-success-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.challenge-success-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Protection Strategy Card */
+.protection-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.protection-situation {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 12px 0;
+}
+
+.protection-section {
+  margin-bottom: 12px;
+}
+
+.protection-section-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.protection-section-text {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin: 0;
+}
+
+.protection-example {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.protection-example-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.protection-example-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  font-style: italic;
+  margin: 0;
+}
+
+.protection-principle {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.protection-principle-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.protection-principle-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Success Metric Card */
+.metric-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.metric-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 12px 0;
+}
+
+.metric-section {
+  margin-bottom: 10px;
+}
+
+.metric-section-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.metric-section-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+.metric-target {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.metric-target-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.metric-target-text {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--success);
+  line-height: 22px;
+  margin: 0;
+}
+
+.metric-meaning {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.metric-meaning-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.metric-meaning-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Advanced Concept Card */
+.concept-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.concept-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 8px 0;
+}
+
+.concept-explanation {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin-bottom: 12px;
+}
+
+.concept-application {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.concept-application-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.concept-application-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .ritual-header,
+  .transition-header,
+  .weekly-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .ritual-duration-badge,
+  .transition-duration-badge,
+  .weekly-energy-badge {
+    align-self: flex-start;
+    margin-top: 8px;
+  }
+}
+

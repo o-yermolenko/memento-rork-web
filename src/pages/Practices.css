@@ -1,0 +1,223 @@
+.practices {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.practices__header {
+  margin-bottom: 2rem;
+}
+
+.practices__title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--color-white);
+  margin-bottom: 0.5rem;
+}
+
+.practices__subtitle {
+  font-size: 0.9375rem;
+  color: var(--color-text-secondary);
+  line-height: 1.5rem;
+}
+
+/* Filter Section */
+.practices__filter-section {
+  margin-bottom: 2rem;
+}
+
+.practices__filter-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.practices__filter-icon {
+  font-size: 1.125rem;
+  color: var(--color-text-secondary);
+}
+
+.practices__filter-title {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.practices__filter-scroll {
+  display: flex;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+}
+
+.practices__filter-scroll::-webkit-scrollbar {
+  height: 4px;
+}
+
+.practices__filter-scroll::-webkit-scrollbar-thumb {
+  background-color: var(--color-border);
+  border-radius: 2px;
+}
+
+.practices__filter-chip {
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  color: var(--color-white);
+  padding: 0.5rem 1rem;
+  border-radius: 1.25rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+
+.practices__filter-chip:hover {
+  border-color: var(--color-primary);
+}
+
+.practices__filter-chip--active {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-background);
+  font-weight: 600;
+}
+
+/* Practices List */
+.practices__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.practices__card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.practices__card:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-primary);
+}
+
+.practices__card-content {
+  display: flex;
+  gap: 1rem;
+  flex: 1;
+}
+
+.practices__icon-container {
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 1.75rem;
+  background-color: var(--color-card-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.practices__icon {
+  font-size: 1.75rem;
+}
+
+.practices__info {
+  flex: 1;
+}
+
+.practices__practice-title {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--color-white);
+  margin: 0 0 0.25rem 0;
+}
+
+.practices__description {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+  line-height: 1.25rem;
+  margin: 0 0 0.5rem 0;
+}
+
+.practices__meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.practices__duration-badge {
+  display: inline-block;
+  background-color: rgba(var(--color-primary-rgb), 0.2);
+  color: var(--color-primary);
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.5rem;
+  font-size: 0.6875rem;
+  font-weight: 600;
+}
+
+.practices__category-badge {
+  display: inline-block;
+  background-color: var(--color-card-light);
+  color: var(--color-text-secondary);
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.5rem;
+  font-size: 0.625rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.practices__favorite-button {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 0.5rem;
+  margin-left: 0.5rem;
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+.practices__favorite-button:hover {
+  transform: scale(1.1);
+}
+
+/* Empty State */
+.practices__empty {
+  padding: 3rem 0;
+  text-align: center;
+}
+
+.practices__empty-text {
+  font-size: 1rem;
+  color: var(--color-text-secondary);
+}
+
+@media (max-width: 768px) {
+  .practices {
+    padding: 1rem;
+  }
+
+  .practices__title {
+    font-size: 1.5rem;
+  }
+
+  .practices__card-content {
+    gap: 0.75rem;
+  }
+
+  .practices__icon-container {
+    width: 3rem;
+    height: 3rem;
+  }
+
+  .practices__icon {
+    font-size: 1.5rem;
+  }
+}
+

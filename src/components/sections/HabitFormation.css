@@ -1,0 +1,752 @@
+/* Habit Formation Section Styles */
+
+.habit-formation-content {
+  width: 100%;
+}
+
+.commitment-section {
+  margin-top: 16px;
+}
+
+.commitment-prompt {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 12px;
+}
+
+.commitment-input {
+  width: 100%;
+  background-color: var(--dark-card-light);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 15px;
+  color: var(--foreground);
+  min-height: 100px;
+  border: 1px solid var(--border);
+  font-family: inherit;
+  resize: vertical;
+}
+
+.commitment-input::placeholder {
+  color: var(--text-secondary);
+}
+
+/* Habit Loop Stage Card */
+.loop-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.loop-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.loop-number {
+  width: 36px;
+  height: 36px;
+  border-radius: 18px;
+  background-color: var(--primary);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.loop-number-text {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--background);
+}
+
+.loop-stage {
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--primary);
+  flex: 1;
+  margin: 0;
+}
+
+.loop-description {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin-bottom: 12px;
+}
+
+.loop-examples-box {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.loop-examples-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.loop-example-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 6px;
+  gap: 8px;
+}
+
+.loop-example-bullet {
+  font-size: 14px;
+  color: var(--primary);
+  margin-top: 2px;
+}
+
+.loop-example-text {
+  flex: 1;
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+}
+
+.loop-key-point {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.loop-key-point-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.loop-key-point-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Behavior Law Card */
+.law-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.law-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.law-number {
+  width: 36px;
+  height: 36px;
+  border-radius: 18px;
+  background-color: var(--primary);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.law-number-text {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--background);
+}
+
+.law-name {
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--primary);
+  flex: 1;
+  margin: 0;
+}
+
+.law-section {
+  margin-bottom: 12px;
+}
+
+.law-section-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.law-section-text {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin: 0;
+}
+
+.law-strategies {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.law-strategies-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.law-strategy-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 6px;
+  gap: 8px;
+}
+
+.law-strategy-bullet {
+  font-size: 14px;
+  color: var(--primary);
+  margin-top: 2px;
+}
+
+.law-strategy-text {
+  flex: 1;
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+}
+
+.law-example {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.law-example-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.law-example-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  font-style: italic;
+  margin: 0;
+}
+
+/* Identity Shift Card */
+.identity-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.identity-icon {
+  font-size: 32px;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.identity-level {
+  margin-bottom: 10px;
+}
+
+.identity-level-highlight {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-left: 3px solid var(--primary);
+}
+
+.identity-level-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.identity-level-text {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin: 0;
+}
+
+.identity-level-text-bold {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--primary);
+  line-height: 22px;
+  margin: 0;
+}
+
+.identity-why {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.identity-why-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.identity-why-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Two Minute Card */
+.two-minute-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.two-minute-row {
+  margin-bottom: 8px;
+}
+
+.two-minute-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.two-minute-text {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin: 0;
+}
+
+.two-minute-arrow {
+  display: flex;
+  justify-content: center;
+  margin: 8px 0;
+}
+
+.two-minute-arrow-text {
+  font-size: 24px;
+  color: var(--primary);
+}
+
+.two-minute-label-scaled {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 4px;
+}
+
+.two-minute-text-scaled {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--primary);
+  line-height: 22px;
+  margin: 0;
+}
+
+.two-minute-why {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  margin-top: 12px;
+}
+
+.two-minute-why-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  font-style: italic;
+  margin: 0;
+}
+
+/* Bad Habit Card */
+.bad-habit-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.bad-habit-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 12px 0;
+}
+
+.bad-habit-row {
+  margin-bottom: 10px;
+}
+
+.bad-habit-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.bad-habit-text {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin: 0;
+}
+
+.bad-habit-new-response {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.bad-habit-response-text {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--success);
+  line-height: 22px;
+  margin: 0;
+}
+
+.bad-habit-strategy {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.bad-habit-strategy-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.bad-habit-strategy-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Habit Stack Card */
+.stack-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.stack-formula {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--primary);
+  line-height: 24px;
+  margin-bottom: 12px;
+}
+
+.stack-why {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.stack-why-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.stack-why-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Environment Card */
+.environment-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.environment-context {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 12px 0;
+}
+
+.environment-changes {
+  margin-bottom: 12px;
+}
+
+.environment-change-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 8px;
+  gap: 10px;
+}
+
+.environment-change-bullet {
+  font-size: 16px;
+  color: var(--success);
+  margin-top: 2px;
+}
+
+.environment-change-text {
+  flex: 1;
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+}
+
+.environment-principle {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--primary);
+}
+
+.environment-principle-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.environment-principle-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  font-style: italic;
+  margin: 0;
+}
+
+/* Mistake Card */
+.mistake-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.mistake-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.mistake-icon {
+  font-size: 20px;
+  margin-top: 2px;
+}
+
+.mistake-title {
+  flex: 1;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--foreground);
+  line-height: 24px;
+  margin: 0;
+}
+
+.mistake-problem {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin-bottom: 12px;
+}
+
+.mistake-solution {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.mistake-solution-icon {
+  font-size: 20px;
+  margin-top: 2px;
+}
+
+.mistake-solution-text {
+  flex: 1;
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin: 0;
+}
+
+/* Tracking Method Card */
+.tracking-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.tracking-method {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 8px 0;
+}
+
+.tracking-description {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin-bottom: 12px;
+}
+
+.tracking-row {
+  margin-bottom: 8px;
+}
+
+.tracking-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.tracking-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Principle Card */
+.principle-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.principle-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.principle-icon {
+  font-size: 24px;
+  margin-top: 2px;
+}
+
+.principle-title {
+  flex: 1;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--primary);
+  line-height: 24px;
+  margin: 0;
+}
+
+.principle-explanation {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin: 0;
+}
+
+/* Habit Plan Exercise */
+.exercise-card {
+  background-color: var(--dark-card);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 24px;
+  border: 1px solid var(--border);
+}
+
+.exercise-section {
+  margin-bottom: 20px;
+}
+
+.exercise-section:last-child {
+  margin-bottom: 0;
+}
+
+.exercise-label {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 8px;
+}
+
+.exercise-input {
+  width: 100%;
+  background-color: var(--dark-card-light);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 15px;
+  color: var(--foreground);
+  min-height: 80px;
+  border: 1px solid var(--border);
+  font-family: inherit;
+  resize: vertical;
+}
+
+.exercise-input::placeholder {
+  color: var(--text-secondary);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .law-header,
+  .loop-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .law-number,
+  .loop-number {
+    margin-bottom: 8px;
+  }
+}
+

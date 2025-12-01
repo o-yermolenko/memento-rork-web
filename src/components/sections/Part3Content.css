@@ -1,0 +1,917 @@
+/* Part 3 - Building Resilience Content Styles */
+
+.part3-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.boundary-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.boundary-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.boundary-description {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin-bottom: 12px;
+}
+
+.boundary-examples-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 8px;
+}
+
+.boundary-example-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 6px;
+}
+
+.boundary-example-bullet {
+  font-size: 14px;
+  color: var(--primary);
+  margin-right: 8px;
+  margin-top: 4px;
+  flex-shrink: 0;
+}
+
+.boundary-example-text {
+  flex: 1;
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+}
+
+.script-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.script-situation {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.script-boundary {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  font-style: italic;
+  background-color: var(--dark-card);
+  padding: 12px;
+  border-radius: 8px;
+  border-left: 3px solid var(--success);
+}
+
+.challenge-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.challenge-text {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 12px;
+}
+
+.challenge-response {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  background-color: var(--dark-card);
+  padding: 12px;
+  border-radius: 8px;
+  border-left: 3px solid var(--primary);
+}
+
+.enforcement-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-top: 16px;
+  border: 1px solid var(--border);
+}
+
+.enforcement-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 16px;
+}
+
+.enforcement-row {
+  margin-bottom: 12px;
+}
+
+.enforcement-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 6px;
+}
+
+.enforcement-text {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+}
+
+.enforcement-result {
+  color: var(--success);
+  font-weight: 500;
+}
+
+.sabotage-reason-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.sabotage-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.sabotage-emoji {
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+.sabotage-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.sabotage-description {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin-bottom: 12px;
+}
+
+.sabotage-example {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--primary);
+}
+
+.sabotage-example-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.sabotage-example-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  font-style: italic;
+}
+
+.pattern-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.pattern-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.pattern-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--foreground);
+}
+
+.pattern-subtitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.pattern-text {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin-bottom: 8px;
+}
+
+.forgiveness-stage-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.forgiveness-stage-header {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.forgiveness-stage-number {
+  width: 36px;
+  height: 36px;
+  border-radius: 18px;
+  background-color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.forgiveness-stage-number-text {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--background);
+}
+
+.forgiveness-stage-content {
+  flex: 1;
+}
+
+.forgiveness-stage-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 6px;
+}
+
+.forgiveness-stage-description {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin-bottom: 12px;
+}
+
+.forgiveness-stage-practice {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.forgiveness-practice-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.forgiveness-practice-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+}
+
+.compassion-comparison-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.compassion-row {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.compassion-col {
+  flex: 1;
+}
+
+.compassion-label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.compassion-label.harsh {
+  color: var(--error);
+}
+
+.compassion-label.kind {
+  color: var(--success);
+}
+
+.compassion-text {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  background-color: var(--dark-card);
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.compassion-text.harsh {
+  border-left: 3px solid var(--error);
+}
+
+.compassion-text.kind {
+  border-left: 3px solid var(--success);
+}
+
+.letter-section {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.letter-prompt {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 8px;
+}
+
+.letter-textarea {
+  width: 100%;
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 15px;
+  color: var(--foreground);
+  min-height: 120px;
+  border: 1px solid var(--border);
+  resize: vertical;
+  font-family: inherit;
+}
+
+.letter-textarea::placeholder {
+  color: var(--text-secondary);
+}
+
+.letter-textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+/* Aware Method Cards */
+.aware-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.aware-header {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.aware-letter {
+  width: 40px;
+  height: 40px;
+  border-radius: 20px;
+  background-color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.aware-letter-text {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--background);
+}
+
+.aware-header-content {
+  flex: 1;
+}
+
+.aware-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 4px;
+}
+
+.aware-description {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+}
+
+.aware-example {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.aware-example-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.aware-example-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  font-style: italic;
+}
+
+/* Strategy Cards */
+.strategy-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.strategy-header {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.strategy-number {
+  width: 36px;
+  height: 36px;
+  border-radius: 18px;
+  background-color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.strategy-number-text {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--background);
+}
+
+.strategy-content {
+  flex: 1;
+}
+
+.strategy-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 4px;
+}
+
+.strategy-description {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+}
+
+.strategy-action {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--primary);
+}
+
+.strategy-action-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.strategy-action-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+}
+
+/* Schema Connection Cards */
+.schema-connection-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.schema-connection-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 12px;
+}
+
+.schema-connection-row {
+  margin-bottom: 8px;
+}
+
+.schema-connection-row:last-child {
+  margin-bottom: 0;
+}
+
+.schema-connection-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.schema-connection-text {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+}
+
+.schema-connection-healing {
+  color: var(--success);
+  font-weight: 500;
+}
+
+/* Commitment Card */
+.commitment-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  border: 1px solid var(--border);
+}
+
+.commitment-prompt {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 12px;
+}
+
+.commitment-input {
+  width: 100%;
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 15px;
+  color: var(--foreground);
+  min-height: 100px;
+  border: 1px solid var(--border);
+  resize: vertical;
+  font-family: inherit;
+  line-height: 22px;
+}
+
+.commitment-input::placeholder {
+  color: var(--text-secondary);
+}
+
+.commitment-input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+/* Compassion Component Cards */
+.compassion-component-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.compassion-component-header {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.compassion-component-number {
+  width: 36px;
+  height: 36px;
+  border-radius: 18px;
+  background-color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.compassion-component-number-text {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--background);
+}
+
+.compassion-component-content {
+  flex: 1;
+}
+
+.compassion-component-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 4px;
+}
+
+.compassion-component-description {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin-bottom: 12px;
+}
+
+.compassion-component-practice {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.compassion-component-practice-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.compassion-component-practice-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+}
+
+/* Misconception Cards */
+.misconception-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.misconception-section {
+  margin-bottom: 8px;
+}
+
+.misconception-section:last-child {
+  margin-bottom: 0;
+}
+
+.misconception-label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.misconception-myth-text {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  opacity: 0.9;
+}
+
+.misconception-truth-text {
+  font-size: 15px;
+  color: var(--success);
+  line-height: 22px;
+  font-weight: 500;
+}
+
+/* Forgiveness Step Cards */
+.forgiveness-question-list {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--primary);
+}
+
+.forgiveness-questions-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.forgiveness-question-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 6px;
+}
+
+.forgiveness-question-item:last-child {
+  margin-bottom: 0;
+}
+
+.forgiveness-question-bullet {
+  font-size: 14px;
+  color: var(--primary);
+  margin-right: 8px;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.forgiveness-question-text {
+  flex: 1;
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+}
+
+/* Practice Cards */
+.practice-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.practice-emoji {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.practice-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 4px;
+}
+
+.practice-description {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 20px;
+  margin-bottom: 12px;
+}
+
+.practice-practice-box {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--primary);
+}
+
+.practice-practice-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.practice-practice-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+}
+
+/* Obstacle Cards */
+.obstacle-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.obstacle-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 12px;
+  font-style: italic;
+}
+
+.obstacle-response {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+  display: flex;
+  gap: 8px;
+}
+
+.obstacle-response-icon {
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.obstacle-response-text {
+  flex: 1;
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+}
+
+/* Comparison Cards */
+.comparison-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.comparison-type {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 12px;
+}
+
+.comparison-row {
+  margin-bottom: 8px;
+}
+
+.comparison-row:last-child {
+  margin-bottom: 0;
+}
+
+.comparison-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.comparison-text {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+}
+
+.comparison-pros {
+  color: var(--success);
+}
+
+/* Affirmation Cards */
+.affirmation-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 8px;
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.affirmation-icon {
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+.affirmation-text {
+  flex: 1;
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .compassion-row {
+    flex-direction: column;
+  }
+}
+

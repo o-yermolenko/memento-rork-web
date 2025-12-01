@@ -73,12 +73,61 @@ export function Home() {
       <div className="home__hero">
         <h1 className="home__title">Your Wellness Journey</h1>
         <div className="home__progress">
-          <span className="home__progress-number">{progress}%</span>
-          <span className="home__progress-label">COMPLETE</span>
+          <div className="home__progress-circle">
+            <svg className="home__progress-ring" viewBox="0 0 120 120">
+              <circle
+                className="home__progress-ring-background"
+                cx="60"
+                cy="60"
+                r="52"
+                fill="none"
+                stroke="rgba(255, 255, 255, 0.1)"
+                strokeWidth="10"
+              />
+              <circle
+                className="home__progress-ring-fill"
+                cx="60"
+                cy="60"
+                r="52"
+                fill="none"
+                stroke="#FF6B35"
+                strokeWidth="10"
+                strokeLinecap="round"
+                strokeDasharray={`${2 * Math.PI * 52}`}
+                strokeDashoffset={`${2 * Math.PI * 52 * (1 - progress / 100)}`}
+                transform="rotate(-90 60 60)"
+              />
+            </svg>
+            <div className="home__progress-content">
+              <span className="home__progress-number">{progress}%</span>
+              <span className="home__progress-label">COMPLETE</span>
+            </div>
+          </div>
         </div>
         <p className="home__subtitle">
           Build lasting mental wellness and productivity through structured learning
         </p>
+      </div>
+
+      <div className="home__section">
+        <h2 className="home__section-title">Daily Practice</h2>
+        <Card 
+          className="home__daily-card clickable" 
+          onClick={() => navigate('/daily')}
+        >
+          <div className="home__daily-content">
+            <div className="home__daily-icon-container">
+              <span className="home__daily-icon">✨</span>
+            </div>
+            <div className="home__daily-text">
+              <h3 className="home__daily-title">Start Your Day</h3>
+              <p className="home__daily-subtitle">
+                Daily affirmations, check-ins & quick practices
+              </p>
+            </div>
+          </div>
+          <span className="home__daily-arrow">❤️</span>
+        </Card>
       </div>
 
       <div className="home__section">

@@ -93,13 +93,27 @@
 }
 
 .section-page__completed-badge {
-  padding: 12px 24px;
-  border-radius: 12px;
-  background-color: var(--success);
-  opacity: 0.2;
+  padding: 10px 20px;
+  border-radius: 8px;
+  background-color: rgba(74, 155, 127, 0.15);
   color: var(--success);
   font-size: 14px;
   font-weight: 600;
-  align-self: flex-start;
+  border: 1px solid var(--success);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.section-page__completed-badge:hover {
+  background-color: rgba(74, 155, 127, 0.25);
+  border-color: var(--success);
+  transform: translateY(-1px);
+}
+
+.section-page__completed-badge:active {
+  transform: translateY(0);
 }
 

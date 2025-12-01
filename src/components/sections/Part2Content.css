@@ -1,0 +1,428 @@
+/* Part 2 - Maladaptive Schemas Content Styles */
+
+.part2-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.schema-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.schema-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.schema-description {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin-bottom: 12px;
+}
+
+.example-box {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--primary);
+}
+
+.example-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.example-text {
+  font-size: 14px;
+  color: var(--foreground);
+  font-style: italic;
+  line-height: 20px;
+}
+
+.cycle-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-top: 16px;
+  border: 1px solid var(--border);
+}
+
+.cycle-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 16px;
+}
+
+.cycle-step {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.cycle-step-number {
+  width: 28px;
+  height: 28px;
+  border-radius: 14px;
+  background-color: var(--primary);
+  color: var(--background);
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cycle-step-content {
+  flex: 1;
+}
+
+.cycle-step-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 4px;
+}
+
+.cycle-step-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+}
+
+.cycle-arrow {
+  font-size: 20px;
+  color: var(--primary);
+  text-align: center;
+  margin: 8px 0;
+}
+
+.reflection-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  display: flex;
+  gap: 12px;
+  border: 1px solid var(--border);
+}
+
+.reflection-icon {
+  font-size: 24px;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.reflection-content {
+  flex: 1;
+}
+
+.reflection-question {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 6px;
+  line-height: 22px;
+}
+
+.reflection-prompt {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 20px;
+}
+
+.exercise-card {
+  background-color: var(--dark-card);
+  border-radius: 12px;
+  padding: 16px;
+  border: 1px solid var(--border);
+}
+
+.exercise-section {
+  margin-bottom: 20px;
+}
+
+.exercise-section:last-child {
+  margin-bottom: 0;
+}
+
+.exercise-label {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 8px;
+}
+
+.exercise-input {
+  width: 100%;
+  background-color: var(--dark-card-light);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 15px;
+  color: var(--foreground);
+  min-height: 80px;
+  border: 1px solid var(--border);
+  resize: vertical;
+  font-family: inherit;
+}
+
+.exercise-input::placeholder {
+  color: var(--text-secondary);
+}
+
+.exercise-input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.trigger-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.trigger-schema {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 12px;
+}
+
+.trigger-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 8px;
+}
+
+.trigger-bullet {
+  font-size: 16px;
+  color: var(--primary);
+  margin-right: 8px;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.trigger-text {
+  flex: 1;
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+}
+
+.step-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.step-header {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.step-number {
+  width: 36px;
+  height: 36px;
+  border-radius: 18px;
+  background-color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.step-number-text {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--background);
+}
+
+.step-header-content {
+  flex: 1;
+}
+
+.step-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 4px;
+}
+
+.step-description {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+}
+
+.step-example {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.step-example-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.step-example-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  font-style: italic;
+}
+
+.evidence-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.evidence-schema {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.evidence-belief {
+  font-size: 15px;
+  color: var(--foreground);
+  font-style: italic;
+  margin-bottom: 12px;
+}
+
+.evidence-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 8px;
+}
+
+.evidence-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 6px;
+}
+
+.evidence-check {
+  font-size: 16px;
+  color: var(--success);
+  margin-right: 8px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.evidence-text {
+  flex: 1;
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+}
+
+.experiment-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.experiment-schema {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 12px;
+}
+
+.experiment-row {
+  margin-bottom: 8px;
+}
+
+.experiment-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.experiment-text {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+}
+
+.experiment-actual {
+  color: var(--success);
+  font-weight: 500;
+}
+
+.transform-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.transform-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.old-indicator {
+  width: 4px;
+  min-height: 20px;
+  background-color: var(--error);
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.new-indicator {
+  width: 4px;
+  min-height: 20px;
+  background-color: var(--success);
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.transform-text {
+  flex: 1;
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+}
+
+.transform-new {
+  font-weight: 500;
+}
+
+.transform-arrow {
+  font-size: 24px;
+  color: var(--primary);
+  text-align: center;
+  margin: 12px 0;
+}
+

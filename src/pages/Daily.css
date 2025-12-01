@@ -1,0 +1,225 @@
+.daily {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.daily__header {
+  margin-bottom: 2rem;
+}
+
+.daily__greeting {
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--color-white);
+  margin-bottom: 0.5rem;
+}
+
+.daily__date {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+}
+
+.daily__section {
+  margin-bottom: 2rem;
+}
+
+.daily__section-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.daily__icon {
+  font-size: 1.25rem;
+}
+
+.daily__section-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-white);
+  margin: 0;
+}
+
+/* Mood Check-in */
+.daily__mood-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 0.75rem;
+  max-width: 600px;
+}
+
+.daily__mood-button {
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.daily__mood-button:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-primary);
+}
+
+.daily__mood-button--selected {
+  border-width: 2px;
+}
+
+.daily__mood-emoji {
+  font-size: 2rem;
+}
+
+.daily__mood-label {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--color-white);
+}
+
+/* Inspiration Cards */
+.daily__inspiration-card,
+.daily__quote-card {
+  background-color: var(--color-card-light);
+  border-radius: 1.25rem;
+  padding: 1.5rem;
+  border: 1px solid var(--color-border);
+}
+
+.daily__affirmation-text {
+  font-size: 1.375rem;
+  font-weight: 500;
+  color: var(--color-white);
+  line-height: 2rem;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.daily__category-badge {
+  display: inline-block;
+  background-color: rgba(var(--color-primary-rgb), 0.2);
+  color: var(--color-primary);
+  padding: 0.375rem 0.75rem;
+  border-radius: 0.75rem;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  margin: 0 auto;
+  display: block;
+  width: fit-content;
+}
+
+.daily__quote-text {
+  font-size: 1.125rem;
+  font-weight: 400;
+  color: var(--color-white);
+  line-height: 1.75rem;
+  font-style: italic;
+  margin-bottom: 1rem;
+}
+
+.daily__quote-author {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  text-align: right;
+}
+
+/* Practices */
+.daily__view-all-button {
+  background: none;
+  border: none;
+  color: var(--color-primary);
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  margin-bottom: 1rem;
+  padding: 0;
+  transition: opacity 0.2s ease;
+}
+
+.daily__view-all-button:hover {
+  opacity: 0.8;
+}
+
+.daily__practices-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 0.75rem;
+}
+
+.daily__practice-card {
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: left;
+}
+
+.daily__practice-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-primary);
+}
+
+.daily__practice-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.daily__practice-icon {
+  font-size: 2rem;
+}
+
+.daily__favorite-button {
+  background: none;
+  border: none;
+  font-size: 1.125rem;
+  cursor: pointer;
+  padding: 0.25rem;
+  transition: transform 0.2s ease;
+}
+
+.daily__favorite-button:hover {
+  transform: scale(1.1);
+}
+
+.daily__practice-title {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--color-white);
+  line-height: 1.25rem;
+  margin-bottom: 0.25rem;
+  margin: 0 0 0.25rem 0;
+}
+
+.daily__practice-duration {
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .daily {
+    padding: 1rem;
+  }
+
+  .daily__greeting {
+    font-size: 1.5rem;
+  }
+
+  .daily__practices-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+}
+

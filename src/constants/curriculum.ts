@@ -176,11 +176,6 @@ export const CURRICULUM: Chapter[] = [
         description: 'Evidence-based productivity methods',
       },
       {
-        id: 'practices',
-        title: 'Productivity Practices',
-        description: 'Build effective work habits',
-      },
-      {
         id: 'minimalism',
         title: 'Minimalism & Mental Clarity',
         description: 'Simplify for better focus',

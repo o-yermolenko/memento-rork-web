@@ -5,6 +5,30 @@ interface CompletedSections {
   [chapterId: string]: string[];
 }
 
+// Generic localStorage hook
+export function useLocalStorage<T>(key: string, initialValue: T): [T, (value: T) => void] {
+  const [storedValue, setStoredValue] = useState<T>(() => {
+    try {
+      const item = window.localStorage.getItem(key);
+      return item ? JSON.parse(item) : initialValue;
+    } catch (error) {
+      console.error(`Error loading ${key} from localStorage:`, error);
+      return initialValue;
+    }
+  });
+
+  const setValue = (value: T) => {
+    try {
+      setStoredValue(value);
+      window.localStorage.setItem(key, JSON.stringify(value));
+    } catch (error) {
+      console.error(`Error saving ${key} to localStorage:`, error);
+    }
+  };
+
+  return [storedValue, setValue];
+}
+
 export function useLocalProgress() {
   const [completedSections, setCompletedSections] = useState<CompletedSections>({});
   const [isLoading, setIsLoading] = useState(true);
@@ -39,6 +63,22 @@ export function useLocalProgress() {
       }
     } catch (error) {
       console.error('Error marking section complete:', error);
+    }
+  };
+
+  const unmarkSectionComplete = async (chapterId: string, sectionId: string) => {
+    try {
+      const chapterCompleted = completedSections[chapterId] || [];
+      if (chapterCompleted.includes(sectionId)) {
+        const newCompleted = {
+          ...completedSections,
+          [chapterId]: chapterCompleted.filter(id => id !== sectionId),
+        };
+        setCompletedSections(newCompleted);
+        localStorage.setItem('mementa-completed-sections', JSON.stringify(newCompleted));
+      }
+    } catch (error) {
+      console.error('Error unmarking section complete:', error);
     }
   };
 
@@ -91,6 +131,7 @@ export function useLocalProgress() {
     progress: completedSections,
     isLoading,
     markSectionComplete,
+    unmarkSectionComplete,
     getChapterProgress,
     getOverallProgress,
     isSectionCompleted,
@@ -147,5 +188,145 @@ export function useLocalNotes(chapterId: string, sectionId?: string) {
   };
 
   return { notes, isLoading, lastSaved, saveNotes, clearNotes, setNotes };
+}
+
+export interface ThoughtEntry {
+  id: string;
+  originalThought: string;
+  challengeEvidence: string;
+  reframedThought: string;
+  createdAt: string;
+}
+
+export function useThoughtEntries() {
+  const [entries, setEntries] = useState<ThoughtEntry[]>([]);
+  const [isLoading, setIsLoading] = useState(true);
+
+  useEffect(() => {
+    loadEntries();
+  }, []);
+
+  const loadEntries = async () => {
+    try {
+      const stored = localStorage.getItem('mementa-thought-entries');
+      if (stored) {
+        setEntries(JSON.parse(stored));
+      }
+    } catch (error) {
+      console.error('Error loading thought entries:', error);
+    } finally {
+      setIsLoading(false);
+    }
+  };
+
+  const addEntry = async (
+    originalThought: string,
+    challengeEvidence: string,
+    reframedThought: string
+  ) => {
+    try {
+      const newEntry: ThoughtEntry = {
+        id: Date.now().toString(),
+        originalThought,
+        challengeEvidence,
+        reframedThought,
+        createdAt: new Date().toISOString(),
+      };
+      const newEntries = [newEntry, ...entries];
+      setEntries(newEntries);
+      localStorage.setItem(
+        'mementa-thought-entries',
+        JSON.stringify(newEntries)
+      );
+      return true;
+    } catch (error) {
+      console.error('Error adding thought entry:', error);
+      return false;
+    }
+  };
+
+  const deleteEntry = async (id: string) => {
+    try {
+      const newEntries = entries.filter((entry) => entry.id !== id);
+      setEntries(newEntries);
+      localStorage.setItem(
+        'mementa-thought-entries',
+        JSON.stringify(newEntries)
+      );
+      return true;
+    } catch (error) {
+      console.error('Error deleting thought entry:', error);
+      return false;
+    }
+  };
+
+  return { entries, isLoading, addEntry, deleteEntry };
+}
+
+export interface AffirmationEntry {
+  id: string;
+  affirmation: string;
+  date: string;
+  createdAt: string;
+}
+
+export function useAffirmations() {
+  const [entries, setEntries] = useState<AffirmationEntry[]>([]);
+  const [isLoading, setIsLoading] = useState(true);
+
+  useEffect(() => {
+    loadEntries();
+  }, []);
+
+  const loadEntries = async () => {
+    try {
+      const stored = localStorage.getItem('mementa-affirmation-entries');
+      if (stored) {
+        setEntries(JSON.parse(stored));
+      }
+    } catch (error) {
+      console.error('Error loading affirmations:', error);
+    } finally {
+      setIsLoading(false);
+    }
+  };
+
+  const addEntry = async (affirmation: string) => {
+    try {
+      const newEntry: AffirmationEntry = {
+        id: Date.now().toString(),
+        affirmation,
+        date: new Date().toLocaleDateString(),
+        createdAt: new Date().toISOString(),
+      };
+      const newEntries = [newEntry, ...entries];
+      setEntries(newEntries);
+      localStorage.setItem(
+        'mementa-affirmation-entries',
+        JSON.stringify(newEntries)
+      );
+      return true;
+    } catch (error) {
+      console.error('Error adding affirmation:', error);
+      return false;
+    }
+  };
+
+  const deleteEntry = async (id: string) => {
+    try {
+      const newEntries = entries.filter((entry) => entry.id !== id);
+      setEntries(newEntries);
+      localStorage.setItem(
+        'mementa-affirmation-entries',
+        JSON.stringify(newEntries)
+      );
+      return true;
+    } catch (error) {
+      console.error('Error deleting affirmation:', error);
+      return false;
+    }
+  };
+
+  return { entries, isLoading, addEntry, deleteEntry };
 }
 
