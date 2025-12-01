@@ -18,6 +18,14 @@ export function PodcastPlayer({ title, audioUrl, duration = '~5 min' }: PodcastP
 
   const speeds = [0.75, 1, 1.25, 1.5, 2];
 
+  // Reset state when audio URL changes (navigating to different section)
+  useEffect(() => {
+    setIsPlaying(false);
+    setCurrentTime(0);
+    setTotalDuration(0);
+    setIsLoading(false);
+  }, [audioUrl]);
+
   useEffect(() => {
     const audio = audioRef.current;
     if (!audio) return;
