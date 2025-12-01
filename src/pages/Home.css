@@ -4,6 +4,317 @@
   gap: var(--space-4xl);
 }
 
+/* ============================================
+   Welcome / Onboarding Experience (New Users)
+   ============================================ */
+
+.home__welcome {
+  padding: var(--space-5xl) var(--space-3xl);
+  text-align: center;
+  background: linear-gradient(180deg, 
+    rgba(30, 30, 30, 0.98) 0%, 
+    rgba(20, 20, 20, 0.95) 100%);
+  border-radius: var(--radius-2xl);
+  margin: 0 var(--space-lg);
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.home__welcome::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(
+    circle,
+    rgba(217, 119, 87, 0.12) 0%,
+    rgba(217, 119, 87, 0.05) 30%,
+    transparent 60%
+  );
+  pointer-events: none;
+}
+
+.home__welcome-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(217, 119, 87, 0.15);
+  border: 1px solid rgba(217, 119, 87, 0.3);
+  border-radius: var(--radius-full);
+  padding: 8px 20px;
+  margin-bottom: var(--space-3xl);
+  position: relative;
+  z-index: 1;
+}
+
+.home__welcome-badge span {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--primary-light);
+  letter-spacing: 0.5px;
+}
+
+.home__welcome-title {
+  font-size: 42px;
+  font-weight: 700;
+  color: var(--white);
+  line-height: 1.2;
+  margin-bottom: var(--space-2xl);
+  position: relative;
+  z-index: 1;
+}
+
+.home__welcome-highlight {
+  color: var(--primary);
+  position: relative;
+}
+
+.home__welcome-subtitle {
+  font-size: var(--text-lg);
+  color: var(--text-secondary);
+  line-height: 1.7;
+  max-width: 500px;
+  margin: 0 auto var(--space-4xl);
+  position: relative;
+  z-index: 1;
+}
+
+.home__welcome-features {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  margin-bottom: var(--space-4xl);
+  position: relative;
+  z-index: 1;
+}
+
+.home__feature {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+}
+
+.home__feature-icon {
+  font-size: 20px;
+}
+
+.home__feature-text {
+  font-size: var(--text-base);
+  color: var(--text-secondary);
+}
+
+.home__start-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  color: white;
+  padding: 18px 40px;
+  border-radius: var(--radius-lg);
+  font-size: var(--text-lg);
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgba(217, 119, 87, 0.4);
+  position: relative;
+  z-index: 1;
+}
+
+.home__start-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 28px rgba(217, 119, 87, 0.5);
+}
+
+.home__start-button:active {
+  transform: translateY(0);
+}
+
+.home__start-button svg {
+  transition: transform 0.2s ease;
+}
+
+.home__start-button:hover svg {
+  transform: translateX(4px);
+}
+
+.home__welcome-note {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+  margin-top: var(--space-xl);
+  position: relative;
+  z-index: 1;
+}
+
+/* Preview Section */
+.home__preview-section {
+  padding: 0 var(--space-2xl);
+  margin-bottom: var(--space-4xl);
+}
+
+.home__preview-title {
+  font-size: var(--text-xl);
+  font-weight: 600;
+  color: var(--white);
+  margin-bottom: var(--space-2xl);
+}
+
+.home__preview-chapters {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.home__preview-chapter {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-lg);
+  padding: var(--space-xl);
+  background-color: var(--dark-card);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  transition: border-color 0.2s ease;
+}
+
+.home__preview-chapter:hover {
+  border-color: var(--medium-gray);
+}
+
+.home__preview-number {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1;
+  min-width: 32px;
+}
+
+.home__preview-info {
+  flex: 1;
+}
+
+.home__preview-chapter-title {
+  font-size: var(--text-md);
+  font-weight: 600;
+  color: var(--white);
+  margin: 0 0 4px 0;
+}
+
+.home__preview-chapter-desc {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.home__preview-more {
+  display: block;
+  width: 100%;
+  padding: var(--space-lg);
+  margin-top: var(--space-lg);
+  background: transparent;
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-lg);
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.home__preview-more:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+  background: rgba(217, 119, 87, 0.05);
+}
+
+/* Quick Actions (Returning Users) */
+.home__quick-actions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+}
+
+.home__quick-action {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  padding: var(--space-xl) var(--space-md);
+  background-color: var(--dark-card);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.home__quick-action:hover {
+  border-color: var(--primary);
+  background-color: var(--dark-card-light);
+  transform: translateY(-2px);
+}
+
+.home__quick-action-icon {
+  font-size: 24px;
+}
+
+.home__quick-action-label {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--foreground);
+}
+
+/* Mobile responsive for welcome */
+@media (max-width: 768px) {
+  .home__welcome {
+    margin: 0;
+    padding: var(--space-4xl) var(--space-xl);
+  }
+
+  .home__welcome-title {
+    font-size: 32px;
+  }
+
+  .home__welcome-subtitle {
+    font-size: var(--text-base);
+  }
+
+  .home__start-button {
+    width: 100%;
+    padding: 16px 32px;
+  }
+
+  .home__preview-section {
+    padding: 0;
+  }
+
+  .home__quick-actions {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-sm);
+  }
+
+  .home__quick-action {
+    padding: var(--space-lg) var(--space-sm);
+  }
+
+  .home__quick-action-icon {
+    font-size: 20px;
+  }
+
+  .home__quick-action-label {
+    font-size: 11px;
+  }
+}
+
+/* ============================================
+   Hero Section (Returning Users)
+   ============================================ */
+
 .home__hero {
   padding: var(--space-5xl) var(--space-3xl);
   text-align: center;
