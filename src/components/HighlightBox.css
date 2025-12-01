@@ -1,29 +1,64 @@
 .highlight-box {
   background-color: var(--dark-card-light);
-  border-radius: 16px;
-  padding: 20px;
+  border-radius: var(--radius-xl);
+  padding: var(--space-2xl);
   border: 1px solid var(--primary);
-  margin: 20px 0;
+  margin: var(--space-3xl) 0;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Subtle gradient overlay for depth */
+.highlight-box::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--primary) 0%, var(--accent) 100%);
+  opacity: 0.6;
 }
 
 .highlight-box--success {
   border-color: var(--success);
 }
 
+.highlight-box--success::before {
+  background: var(--success);
+}
+
 .highlight-box--warning {
   border-color: var(--warning);
 }
 
+.highlight-box--warning::before {
+  background: var(--warning);
+}
+
 .highlight-box__title {
-  font-size: 18px;
+  font-size: var(--text-lg);
   font-weight: 600;
   color: var(--foreground);
-  margin-bottom: 12px;
+  margin-bottom: var(--space-md);
+  line-height: var(--leading-tight);
 }
 
 .highlight-box__content {
-  font-size: 16px;
+  font-size: var(--text-base);
   color: var(--foreground);
-  line-height: 24px;
+  line-height: var(--leading-relaxed);
+}
+
+.highlight-box__content p {
+  margin: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .highlight-box {
+    padding: var(--space-xl);
+    margin: var(--space-2xl) 0;
+  }
 }
 

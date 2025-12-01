@@ -68,6 +68,8 @@ export function Home() {
     '#C77DFF',
   ];
 
+  const isComplete = progress >= 100;
+
   return (
     <div className="home">
       <div className="home__hero">
@@ -90,7 +92,7 @@ export function Home() {
                 cy="60"
                 r="52"
                 fill="none"
-                stroke="#FF6B35"
+                stroke={isComplete ? "#63ff84" : "#FF6B35"}
                 strokeWidth="10"
                 strokeLinecap="round"
                 strokeDasharray={`${2 * Math.PI * 52}`}
@@ -99,13 +101,31 @@ export function Home() {
               />
             </svg>
             <div className="home__progress-content">
-              <span className="home__progress-number">{progress}%</span>
-              <span className="home__progress-label">COMPLETE</span>
+              {isComplete ? (
+                <>
+                  <span className="home__progress-icon">🎉</span>
+                  <span className="home__progress-label">COMPLETE</span>
+                </>
+              ) : (
+                <>
+                  <span className="home__progress-number">{progress}%</span>
+                  <span className="home__progress-label">COMPLETE</span>
+                </>
+              )}
             </div>
           </div>
+          {isComplete && (
+            <div className="home__completion-badge">
+              <span className="home__completion-badge-icon">✨</span>
+              <span className="home__completion-badge-text">New chapters coming soon!</span>
+            </div>
+          )}
         </div>
         <p className="home__subtitle">
-          Build lasting mental wellness and productivity through structured learning
+          {isComplete 
+            ? "Congratulations! You've completed all available content. Stay tuned for more!"
+            : "Build lasting mental wellness and productivity through structured learning"
+          }
         </p>
       </div>
 
@@ -207,4 +227,5 @@ export function Home() {
     </div>
   );
 }
+
 

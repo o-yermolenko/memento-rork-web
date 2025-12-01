@@ -1,14 +1,15 @@
 .card {
   background-color: var(--dark-card);
-  border-radius: 16px;
-  padding: 24px;
+  border-radius: var(--radius-xl);
+  padding: var(--space-2xl);
   border: 1px solid var(--border);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition: all var(--transition-normal);
 }
 
 .card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  border-color: var(--medium-gray);
 }
 
 .card.clickable {
@@ -17,5 +18,22 @@
 
 .card.clickable:active {
   transform: translateY(0);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Card variants */
+.card--subtle {
+  background-color: var(--dark-card-light);
+}
+
+.card--bordered {
+  border-color: var(--primary);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .card {
+    padding: var(--space-xl);
+  }
 }
 

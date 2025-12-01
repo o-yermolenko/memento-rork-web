@@ -1,7 +1,9 @@
 import { useEffect } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import { Section } from '../components/Section';
+import { PodcastPlayer } from '../components/PodcastPlayer';
 import { getChapterById, getSectionById, getNextSection, getPreviousSection } from '../constants/curriculum';
+import { getAudioUrl } from '../constants/audioFiles';
 import { useLocalProgress } from '../hooks/useLocalStorage';
 
 // Introduction sections
@@ -198,6 +200,12 @@ export function SectionPage() {
           <p className="section-page__description">{section.description}</p>
         )}
       </div>
+
+      <PodcastPlayer 
+        title={section.title}
+        audioUrl={getAudioUrl(id, sectionId)}
+        duration="~5 min"
+      />
 
       <div className="section-page__content">
         {renderContent()}

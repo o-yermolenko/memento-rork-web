@@ -1,0 +1,1160 @@
+/* Conclusion Sections Styles (Journey Summary & Your Next Steps) */
+
+.journey-summary-content,
+.next-steps-content {
+  width: 100%;
+}
+
+/* Chapter Summary Card */
+.chapter-summary-card {
+  background-color: var(--dark-card-light);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  margin-bottom: var(--space-xl);
+  border: 1px solid var(--border);
+  transition: border-color var(--transition-normal);
+}
+
+.chapter-summary-card:hover {
+  border-color: var(--medium-gray);
+}
+
+.chapter-summary-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.chapter-summary-icon {
+  font-size: 28px;
+  margin-top: 2px;
+}
+
+.chapter-summary-titles {
+  flex: 1;
+}
+
+.chapter-summary-chapter {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.chapter-summary-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 4px 0 0 0;
+}
+
+.chapter-summary-learnings {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.chapter-summary-learnings-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.chapter-summary-learning-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 6px;
+  gap: 8px;
+}
+
+.chapter-summary-bullet {
+  font-size: 14px;
+  color: var(--success);
+  margin-top: 2px;
+}
+
+.chapter-summary-learning-text {
+  flex: 1;
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+}
+
+.chapter-summary-transformation {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--primary);
+}
+
+.chapter-summary-transformation-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.chapter-summary-transformation-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+  font-style: italic;
+}
+
+/* Skill Category Card */
+.skill-category-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.skill-category-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.skill-category-icon {
+  font-size: 24px;
+}
+
+.skill-category-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0;
+}
+
+.skill-category-skills {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.skill-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 6px;
+  gap: 8px;
+}
+
+.skill-bullet {
+  font-size: 14px;
+  color: var(--primary);
+  margin-top: 2px;
+}
+
+.skill-text {
+  flex: 1;
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+}
+
+/* Transformation Card */
+.transformation-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+  position: relative;
+}
+
+.transformation-stage {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 12px 0;
+}
+
+.transformation-characteristics {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.transformation-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 8px;
+  gap: 10px;
+}
+
+.transformation-bullet {
+  font-size: 14px;
+  margin-top: 2px;
+}
+
+.transformation-card:first-of-type .transformation-bullet {
+  color: var(--error);
+}
+
+.transformation-card:last-of-type .transformation-bullet {
+  color: var(--success);
+}
+
+.transformation-text {
+  flex: 1;
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+}
+
+.transformation-arrow {
+  text-align: center;
+  font-size: 32px;
+  color: var(--primary);
+  margin: 16px 0;
+}
+
+/* Commitment Card */
+.commitment-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.commitment-quality {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 6px 0;
+}
+
+.commitment-description {
+  font-size: 15px;
+  color: var(--foreground);
+  margin-bottom: 12px;
+}
+
+.commitment-acknowledgment {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.commitment-acknowledgment-icon {
+  font-size: 16px;
+}
+
+.commitment-acknowledgment-text {
+  font-size: 14px;
+  color: var(--foreground);
+  font-style: italic;
+  line-height: 20px;
+}
+
+/* Personal Summary Exercise */
+.personal-summary-card {
+  background-color: var(--dark-card);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 24px;
+  border: 1px solid var(--border);
+}
+
+.personal-summary-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 16px 0;
+  text-align: center;
+}
+
+.personal-summary-section {
+  margin-bottom: 20px;
+}
+
+.personal-summary-section:last-child {
+  margin-bottom: 0;
+}
+
+.personal-summary-label {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 8px;
+}
+
+.personal-summary-input {
+  width: 100%;
+  background-color: var(--dark-card-light);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 15px;
+  color: var(--foreground);
+  min-height: 80px;
+  border: 1px solid var(--border);
+  font-family: inherit;
+  resize: vertical;
+}
+
+.personal-summary-input::placeholder {
+  color: var(--text-secondary);
+}
+
+/* Integration Diagram */
+.integration-diagram {
+  background-color: var(--dark-card);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 24px;
+  border: 1px solid var(--border);
+}
+
+.integration-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 20px 0;
+  text-align: center;
+}
+
+.integration-elements {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.integration-element {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  background-color: var(--dark-card-light);
+  border-radius: 8px;
+  padding: 12px 16px;
+}
+
+.integration-element-icon {
+  font-size: 24px;
+}
+
+.integration-element-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--foreground);
+  text-align: center;
+}
+
+.integration-arrow {
+  font-size: 20px;
+  color: var(--primary);
+}
+
+.integration-cycle-arrow {
+  text-align: center;
+  margin-top: 16px;
+  font-size: 14px;
+  color: var(--primary);
+  font-weight: 600;
+}
+
+/* Gratitude Moment Card */
+.gratitude-moment-card {
+  background-color: var(--dark-card);
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+  border: 1px solid var(--border);
+  text-align: center;
+}
+
+.gratitude-moment-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 12px 0;
+}
+
+.gratitude-moment-instruction {
+  font-size: 15px;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+
+.gratitude-moment-quote {
+  background-color: var(--dark-card-light);
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 16px;
+  border-left: 3px solid var(--primary);
+}
+
+.gratitude-moment-quote p {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--foreground);
+  font-style: italic;
+  margin: 0;
+}
+
+.gratitude-moment-reflection {
+  font-size: 15px;
+  color: var(--foreground);
+  margin-bottom: 12px;
+}
+
+.gratitude-moment-input {
+  width: 100%;
+  background-color: var(--dark-card-light);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 15px;
+  color: var(--foreground);
+  min-height: 80px;
+  border: 1px solid var(--border);
+  font-family: inherit;
+  resize: vertical;
+  text-align: left;
+}
+
+.gratitude-moment-input::placeholder {
+  color: var(--text-secondary);
+}
+
+/* Immediate Action Card */
+.immediate-action-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.immediate-action-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.immediate-action-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0;
+}
+
+.immediate-action-time-badge {
+  background-color: var(--dark-card);
+  border-radius: 6px;
+  padding: 4px 10px;
+}
+
+.immediate-action-time {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--success);
+}
+
+.immediate-action-description {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin-bottom: 12px;
+}
+
+.immediate-action-why {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.immediate-action-why-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-right: 6px;
+}
+
+.immediate-action-why-text {
+  font-size: 14px;
+  color: var(--foreground);
+}
+
+.immediate-action-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+}
+
+.immediate-action-checkbox input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--success);
+}
+
+.immediate-action-checkbox label {
+  font-size: 14px;
+  color: var(--foreground);
+  cursor: pointer;
+}
+
+/* Weekly Focus Card */
+.weekly-focus-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.weekly-focus-header {
+  margin-bottom: 14px;
+}
+
+.weekly-focus-week {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.weekly-focus-theme {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 4px 0 0 0;
+}
+
+.weekly-focus-priorities,
+.weekly-focus-avoid {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.weekly-focus-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.weekly-focus-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 6px;
+  gap: 8px;
+}
+
+.weekly-focus-bullet {
+  font-size: 14px;
+  color: var(--success);
+  margin-top: 2px;
+}
+
+.weekly-focus-item.avoid .weekly-focus-bullet {
+  color: var(--error);
+}
+
+.weekly-focus-text {
+  flex: 1;
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+}
+
+.weekly-focus-success {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.weekly-focus-success-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.weekly-focus-success-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Monthly Milestone Card */
+.monthly-milestone-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.monthly-milestone-header {
+  margin-bottom: 12px;
+}
+
+.monthly-milestone-time {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.monthly-milestone-focus {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 4px 0 0 0;
+}
+
+.monthly-milestone-activities {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.monthly-milestone-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 6px;
+  gap: 8px;
+}
+
+.monthly-milestone-bullet {
+  font-size: 14px;
+  color: var(--primary);
+  margin-top: 2px;
+}
+
+.monthly-milestone-text {
+  flex: 1;
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+}
+
+.monthly-milestone-checkin {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--primary);
+}
+
+.monthly-milestone-checkin-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.monthly-milestone-checkin-text {
+  font-size: 14px;
+  color: var(--foreground);
+  font-style: italic;
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Support System Card */
+.support-system-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.support-system-type {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 6px 0;
+}
+
+.support-system-description {
+  font-size: 15px;
+  color: var(--foreground);
+  margin-bottom: 14px;
+}
+
+.support-system-section {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.support-system-section:last-child {
+  margin-bottom: 0;
+}
+
+.support-system-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.support-system-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 6px;
+  gap: 8px;
+}
+
+.support-system-bullet {
+  font-size: 14px;
+  color: var(--primary);
+  margin-top: 2px;
+}
+
+.support-system-text {
+  flex: 1;
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+}
+
+/* Setback Strategy Card */
+.setback-strategy-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.setback-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 8px 0;
+}
+
+.setback-normalcy {
+  font-size: 15px;
+  color: var(--text-secondary);
+  font-style: italic;
+  margin-bottom: 14px;
+}
+
+.setback-response {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.setback-response-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.setback-response-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 8px;
+  gap: 8px;
+}
+
+.setback-response-number {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--primary);
+  min-width: 20px;
+}
+
+.setback-response-text {
+  flex: 1;
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+}
+
+.setback-reframe {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.setback-reframe-icon {
+  font-size: 16px;
+}
+
+.setback-reframe-text {
+  font-size: 14px;
+  color: var(--foreground);
+  font-style: italic;
+  line-height: 20px;
+}
+
+/* Long-Term Strategy Card */
+.long-term-strategy-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.long-term-strategy-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.long-term-strategy-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0;
+}
+
+.long-term-strategy-frequency-badge {
+  background-color: var(--dark-card);
+  border-radius: 6px;
+  padding: 4px 10px;
+}
+
+.long-term-strategy-frequency {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.long-term-strategy-description {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin-bottom: 12px;
+}
+
+.long-term-strategy-elements {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.long-term-strategy-elements-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.long-term-strategy-element-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 6px;
+  gap: 8px;
+}
+
+.long-term-strategy-bullet {
+  font-size: 14px;
+  color: var(--primary);
+  margin-top: 2px;
+}
+
+.long-term-strategy-element-text {
+  flex: 1;
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+}
+
+/* Resource Category Card */
+.resource-category-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+.resource-category-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 12px 0;
+}
+
+.resource-list {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.resource-item {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.resource-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.resource-item:first-child {
+  padding-top: 0;
+}
+
+.resource-title {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 4px;
+}
+
+.resource-description {
+  display: block;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+/* Action Blueprint Exercise */
+.action-blueprint-card {
+  background-color: var(--dark-card);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 24px;
+  border: 1px solid var(--border);
+}
+
+.action-blueprint-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 16px 0;
+  text-align: center;
+}
+
+.action-blueprint-section {
+  margin-bottom: 20px;
+}
+
+.action-blueprint-section:last-child {
+  margin-bottom: 0;
+}
+
+.action-blueprint-label {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 8px;
+}
+
+.action-blueprint-input {
+  width: 100%;
+  background-color: var(--dark-card-light);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 15px;
+  color: var(--foreground);
+  min-height: 80px;
+  border: 1px solid var(--border);
+  font-family: inherit;
+  resize: vertical;
+}
+
+.action-blueprint-input::placeholder {
+  color: var(--text-secondary);
+}
+
+/* Final Pledge */
+.final-pledge-card {
+  background-color: var(--dark-card);
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+  border: 2px solid var(--primary);
+}
+
+.final-pledge-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 16px 0;
+  text-align: center;
+}
+
+.final-pledge-text {
+  margin-bottom: 20px;
+}
+
+.final-pledge-text p {
+  font-size: 16px;
+  color: var(--foreground);
+  margin-bottom: 12px;
+}
+
+.pledge-name-input {
+  background-color: transparent;
+  border: none;
+  border-bottom: 2px solid var(--primary);
+  color: var(--primary);
+  font-size: 16px;
+  padding: 2px 8px;
+  font-family: inherit;
+  min-width: 150px;
+}
+
+.pledge-name-input::placeholder {
+  color: var(--text-secondary);
+}
+
+.pledge-list {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.pledge-list li {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 28px;
+}
+
+.final-pledge-signature {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  background-color: var(--dark-card-light);
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.signature-section,
+.date-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 200px;
+}
+
+.signature-label,
+.date-label {
+  font-size: 14px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.signature-input,
+.date-input {
+  flex: 1;
+  background-color: var(--dark-card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 10px 12px;
+  font-size: 14px;
+  color: var(--foreground);
+}
+
+/* Congratulations Section */
+.congratulations-section {
+  background: linear-gradient(135deg, var(--dark-card-light) 0%, var(--dark-card) 100%);
+  border-radius: 16px;
+  padding: 40px 24px;
+  text-align: center;
+  border: 2px solid var(--primary);
+}
+
+.congratulations-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0 0 16px 0;
+}
+
+.congratulations-text {
+  font-size: 17px;
+  color: var(--foreground);
+  line-height: 28px;
+  max-width: 600px;
+  margin: 0 auto 24px;
+}
+
+.completion-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: var(--primary);
+  color: var(--dark-card);
+  border-radius: 50px;
+  padding: 12px 24px;
+}
+
+.badge-icon {
+  font-size: 24px;
+}
+
+.badge-text {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .chapter-summary-header {
+    flex-direction: column;
+  }
+
+  .integration-elements {
+    flex-direction: column;
+  }
+
+  .integration-arrow {
+    transform: rotate(90deg);
+  }
+
+  .final-pledge-signature {
+    flex-direction: column;
+  }
+
+  .signature-section,
+  .date-section {
+    width: 100%;
+  }
+
+  .congratulations-section {
+    padding: 30px 16px;
+  }
+
+  .congratulations-title {
+    font-size: 26px;
+  }
+}
+

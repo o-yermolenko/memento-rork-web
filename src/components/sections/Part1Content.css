@@ -1,37 +1,51 @@
 .part1-content {
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: var(--space-xl);
 }
 
 .section-title {
-  font-size: 20px;
+  font-size: var(--text-xl);
   font-weight: 600;
   color: var(--foreground);
-  margin-bottom: 16px;
+  margin-bottom: var(--space-xl);
+  line-height: var(--leading-tight);
 }
 
 .paragraph {
-  font-size: 16px;
+  font-size: var(--text-base);
   color: var(--foreground);
-  line-height: 26px;
-  margin-bottom: 12px;
+  line-height: var(--leading-relaxed);
+  margin-bottom: var(--space-lg);
+}
+
+.paragraph:last-child {
+  margin-bottom: 0;
 }
 
 /* Feature List */
 .feature-list {
   list-style: none;
   padding: 0;
-  margin: 0;
+  margin: var(--space-xl) 0;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: var(--space-lg);
 }
 
 .feature-list li {
   display: flex;
   align-items: flex-start;
-  gap: 12px;
+  gap: var(--space-md);
+  padding: var(--space-lg);
+  background-color: var(--dark-card-light);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  transition: border-color var(--transition-normal);
+}
+
+.feature-list li:hover {
+  border-color: var(--medium-gray);
 }
 
 .feature-list .icon {
@@ -39,13 +53,14 @@
   flex-shrink: 0;
   width: 24px;
   text-align: center;
+  margin-top: 2px;
 }
 
 .feature-list li div {
   flex: 1;
-  font-size: 16px;
+  font-size: var(--text-sm);
   color: var(--foreground);
-  line-height: 24px;
+  line-height: var(--leading-relaxed);
 }
 
 .feature-list li strong {
@@ -55,8 +70,8 @@
 
 /* Numbered List */
 .numbered-list {
-  padding-left: 24px;
-  margin: 16px 0;
+  padding-left: var(--space-2xl);
+  margin: var(--space-xl) 0;
   display: flex;
   flex-direction: column;
   gap: 12px;

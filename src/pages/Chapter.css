@@ -7,95 +7,101 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 48px;
+  padding: var(--space-5xl);
   text-align: center;
 }
 
 .chapter__header {
-  padding: 32px 24px;
+  padding: var(--space-4xl) var(--space-3xl);
   text-align: center;
-  border-radius: 16px;
-  margin-bottom: 24px;
+  border-radius: var(--radius-2xl);
+  margin-bottom: var(--space-3xl);
   color: white;
 }
 
 .chapter__header-icon {
-  width: 80px;
-  height: 80px;
-  border-radius: 40px;
+  width: 88px;
+  height: 88px;
+  border-radius: var(--radius-full);
   background-color: rgba(255, 255, 255, 0.2);
   display: flex;
   align-items: center;
   justify-content: center;
-  margin: 0 auto 20px;
+  margin: 0 auto var(--space-2xl);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
 }
 
 .chapter__title {
-  font-size: 28px;
+  font-size: var(--text-3xl);
   font-weight: 700;
   color: white;
-  margin-bottom: 12px;
+  margin-bottom: var(--space-md);
+  line-height: var(--leading-tight);
 }
 
 .chapter__description {
-  font-size: 16px;
+  font-size: var(--text-md);
   color: white;
   opacity: 0.9;
-  margin-bottom: 24px;
+  margin-bottom: var(--space-3xl);
   max-width: 500px;
   margin-left: auto;
   margin-right: auto;
+  line-height: var(--leading-relaxed);
 }
 
 .chapter__progress-card {
-  background-color: rgba(255, 255, 255, 0.2);
-  margin-bottom: 24px;
+  background-color: rgba(255, 255, 255, 0.15);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  margin-bottom: var(--space-2xl);
   max-width: 400px;
   margin-left: auto;
   margin-right: auto;
   width: 100%;
+  backdrop-filter: blur(8px);
 }
 
 .chapter__progress-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 8px;
+  margin-bottom: var(--space-sm);
 }
 
 .chapter__progress-label {
   color: white;
-  font-size: 14px;
+  font-size: var(--text-sm);
   font-weight: 600;
 }
 
 .chapter__progress-percentage {
   color: white;
-  font-size: 14px;
+  font-size: var(--text-sm);
   font-weight: 700;
 }
 
 .chapter__progress-bar-bg {
   height: 8px;
-  background-color: rgba(255, 255, 255, 0.3);
-  border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.25);
+  border-radius: var(--radius-sm);
   overflow: hidden;
 }
 
 .chapter__progress-bar-fill {
   height: 100%;
   background-color: white;
-  border-radius: 4px;
-  transition: width 0.3s ease;
+  border-radius: var(--radius-sm);
+  transition: width var(--transition-slow);
 }
 
 .chapter__completed-row {
   display: flex;
   align-items: center;
-  gap: 8px;
-  margin-top: 12px;
+  gap: var(--space-sm);
+  margin-top: var(--space-md);
   color: white;
-  font-size: 14px;
+  font-size: var(--text-sm);
   font-weight: 600;
 }
 
@@ -104,18 +110,19 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
-  padding: 14px 24px;
-  border-radius: 12px;
-  font-size: 16px;
+  gap: var(--space-sm);
+  padding: var(--space-lg) var(--space-2xl);
+  border-radius: var(--radius-lg);
+  font-size: var(--text-md);
   font-weight: 600;
   cursor: pointer;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-  transition: transform 0.2s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: all var(--transition-normal);
 }
 
 .chapter__start-button:hover {
   transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
 }
 
 .chapter__start-button:active {
@@ -123,39 +130,39 @@
 }
 
 .chapter__sections {
-  padding: 24px 0;
+  padding: var(--space-3xl) 0;
 }
 
 .chapter__sections-title {
-  font-size: 20px;
+  font-size: var(--text-xl);
   font-weight: 700;
   color: var(--foreground);
-  margin-bottom: 16px;
+  margin-bottom: var(--space-xl);
 }
 
 .chapter__sections-list {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: var(--space-md);
 }
 
 .chapter__section-card {
   display: flex;
   flex-direction: row;
   align-items: center;
-  gap: 16px;
-  padding: 16px;
+  gap: var(--space-xl);
+  padding: var(--space-xl);
 }
 
 .chapter__section-number {
-  width: 40px;
-  height: 40px;
-  border-radius: 20px;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-full);
   background-color: var(--medium-gray);
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 16px;
+  font-size: var(--text-md);
   font-weight: 600;
   color: var(--foreground);
   flex-shrink: 0;
@@ -166,20 +173,56 @@
 }
 
 .chapter__section-title {
-  font-size: 16px;
+  font-size: var(--text-md);
   font-weight: 600;
   color: var(--foreground);
-  margin-bottom: 4px;
+  margin-bottom: var(--space-xs);
+  line-height: var(--leading-tight);
 }
 
 .chapter__section-description {
-  font-size: 14px;
+  font-size: var(--text-sm);
   color: var(--text-secondary);
-  line-height: 20px;
+  line-height: var(--leading-normal);
 }
 
 .chapter__section-card svg {
   color: var(--text-secondary);
   flex-shrink: 0;
+  transition: color var(--transition-normal);
+}
+
+.chapter__section-card:hover svg {
+  color: var(--primary);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .chapter__header {
+    padding: var(--space-3xl) var(--space-xl);
+  }
+
+  .chapter__header-icon {
+    width: 72px;
+    height: 72px;
+  }
+
+  .chapter__title {
+    font-size: var(--text-2xl);
+  }
+
+  .chapter__sections {
+    padding: var(--space-2xl) 0;
+  }
+
+  .chapter__section-card {
+    padding: var(--space-lg);
+    gap: var(--space-lg);
+  }
+
+  .chapter__section-number {
+    width: 40px;
+    height: 40px;
+  }
 }
 

@@ -87,7 +87,12 @@ export function useLocalProgress() {
     if (!chapter || chapter.sections.length === 0) return 0;
     
     const completed = completedSections[chapterId] || [];
-    return Math.round((completed.length / chapter.sections.length) * 100);
+    // Only count sections that still exist in the curriculum
+    const validCompleted = completed.filter(sectionId => 
+      chapter.sections.some(s => s.id === sectionId)
+    );
+    const progress = Math.round((validCompleted.length / chapter.sections.length) * 100);
+    return Math.min(progress, 100); // Cap at 100%
   };
 
   const getOverallProgress = (): number => {
@@ -98,12 +103,17 @@ export function useLocalProgress() {
       if (chapter.sections.length > 0) {
         totalSections += chapter.sections.length;
         const completed = completedSections[chapter.id] || [];
-        completedCount += completed.length;
+        // Only count sections that still exist in the curriculum
+        const validCompleted = completed.filter(sectionId => 
+          chapter.sections.some(s => s.id === sectionId)
+        );
+        completedCount += validCompleted.length;
       }
     });
     
     if (totalSections === 0) return 0;
-    return Math.round((completedCount / totalSections) * 100);
+    const progress = Math.round((completedCount / totalSections) * 100);
+    return Math.min(progress, 100); // Cap at 100%
   };
 
   const isSectionCompleted = (chapterId: string, sectionId: string): boolean => {

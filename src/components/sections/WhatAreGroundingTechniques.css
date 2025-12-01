@@ -1,0 +1,520 @@
+/* What Are Grounding Techniques Section Styles */
+
+.grounding-techniques-content {
+  width: 100%;
+}
+
+/* Situation Card */
+.situation-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.situation-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.situation-emoji {
+  font-size: 24px;
+}
+
+.situation-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0;
+  flex: 1;
+}
+
+.situation-description {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin: 0 0 12px 0;
+}
+
+.situation-example-box {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--primary);
+}
+
+.situation-example-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.situation-example-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  font-style: italic;
+}
+
+/* Type Card */
+.type-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.type-header {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.type-number {
+  width: 40px;
+  height: 40px;
+  border-radius: 20px;
+  background-color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.type-number-text {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--background);
+}
+
+.type-content {
+  flex: 1;
+}
+
+.type-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin: 0 0 4px 0;
+}
+
+.type-description {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin: 0;
+}
+
+.type-when-box {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.type-when-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.type-when-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+}
+
+.type-examples-box {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.type-examples-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.type-example-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 6px;
+}
+
+.type-example-bullet {
+  font-size: 14px;
+  color: var(--primary);
+  margin-right: 8px;
+  margin-top: 2px;
+}
+
+.type-example-text {
+  flex: 1;
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+}
+
+/* Sense Step Card */
+.sense-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.sense-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.sense-number {
+  width: 48px;
+  height: 48px;
+  border-radius: 24px;
+  background-color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.sense-number-text {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--background);
+}
+
+.sense-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin: 0;
+  flex: 1;
+}
+
+.sense-instruction {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin: 0 0 12px 0;
+}
+
+.sense-example-box {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.sense-example-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.sense-example-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+  font-style: italic;
+}
+
+/* Technique Card */
+.technique-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.technique-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 6px 0;
+}
+
+.technique-description {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+  margin: 0 0 12px 0;
+  font-style: italic;
+}
+
+.technique-section {
+  margin-bottom: 12px;
+}
+
+.technique-section-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+}
+
+.technique-section-text {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+}
+
+.technique-why-box {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.technique-why-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.technique-why-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+}
+
+/* Mistake Card */
+.mistake-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.mistake-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.mistake-icon {
+  font-size: 20px;
+  margin-top: 2px;
+}
+
+.mistake-title {
+  flex: 1;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--foreground);
+  line-height: 24px;
+  margin: 0;
+}
+
+.mistake-correction {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.mistake-correction-icon {
+  font-size: 20px;
+  margin-top: 2px;
+}
+
+.mistake-correction-text {
+  flex: 1;
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+}
+
+/* Daily Grounding Card */
+.daily-grounding-card {
+  background-color: var(--dark-card-light);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.daily-time {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 12px 0;
+}
+
+.daily-practice-box {
+  margin-bottom: 12px;
+}
+
+.daily-practice-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.daily-practice-text {
+  font-size: 15px;
+  color: var(--foreground);
+  line-height: 22px;
+}
+
+.daily-benefit-box {
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 3px solid var(--success);
+}
+
+.daily-benefit-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.daily-benefit-text {
+  font-size: 14px;
+  color: var(--foreground);
+  line-height: 20px;
+}
+
+/* Grounding Exercise Card */
+.grounding-exercise-card {
+  background-color: var(--dark-card-light);
+  border-radius: 16px;
+  padding: 24px;
+  margin: 16px 0;
+  border: 2px solid var(--primary);
+}
+
+.grounding-exercise-card .exercise-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 16px 0;
+}
+
+.exercise-section {
+  margin-bottom: 20px;
+}
+
+.exercise-section:last-child {
+  margin-bottom: 0;
+}
+
+.exercise-label {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 8px;
+}
+
+.exercise-input {
+  width: 100%;
+  background-color: var(--dark-card);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 15px;
+  color: var(--foreground);
+  min-height: 80px;
+  border: 1px solid var(--border);
+  font-family: inherit;
+  resize: vertical;
+}
+
+.exercise-input::placeholder {
+  color: var(--text-secondary);
+}
+
+.exercise-input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+/* Commitment Section */
+.commitment-section {
+  margin-top: 16px;
+}
+
+.commitment-prompt {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 12px;
+}
+
+.commitment-input {
+  width: 100%;
+  background-color: var(--dark-card-light);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 15px;
+  color: var(--foreground);
+  min-height: 100px;
+  border: 1px solid var(--border);
+  font-family: inherit;
+  resize: vertical;
+}
+
+.commitment-input::placeholder {
+  color: var(--text-secondary);
+}
+
+.commitment-input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .type-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .sense-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .sense-number {
+    width: 40px;
+    height: 40px;
+  }
+
+  .sense-number-text {
+    font-size: 20px;
+  }
+}
+
