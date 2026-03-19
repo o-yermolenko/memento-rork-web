@@ -1,318 +1,228 @@
-import { useState, useRef } from 'react';
-import { useNavigate } from 'react-router-dom';
-import { Card } from '../components/Card';
-import { CURRICULUM } from '../constants/curriculum';
-import { useLocalProgress } from '../hooks/useLocalStorage';
-import './Home.css';
+import { useNavigate } from "react-router-dom";
+import { useAuth } from "../hooks/useAuth";
+import { useUserProfile } from "../hooks/useUserProfile";
+import { StreakBadge } from "../components/StreakBadge";
+import { SCHEMA_RESULTS } from "../constants/schemaResults";
+import type { SchemaType } from "../constants/schemaResults";
+import {
+  CHAPTERS,
+  isChapterCompleted,
+  getNextIncompleteChapter,
+  getCompletedChapterCount,
+} from "../constants/chapters";
+import {
+  Play,
+  BookOpen,
+  Sparkles,
+  LogIn,
+  ChevronRight,
+  CheckCircle,
+  Lock,
+} from "lucide-react";
+import "./Home.css";
 
 export function Home() {
   const navigate = useNavigate();
-  const { getOverallProgress, getChapterProgress, getNextIncompleteSection } = useLocalProgress();
-  const progress = getOverallProgress();
-  const nextSection = getNextIncompleteSection();
-  const [activeCarouselIndex, setActiveCarouselIndex] = useState(0);
-  const carouselRef = useRef<HTMLDivElement>(null);
+  const { isAuthenticated, loading: authLoading } = useAuth();
+  const {
+    profile,
+    loading: profileLoading,
+    sessionsCompleted,
+    currentStreak,
+    schemaType,
+  } = useUserProfile();
 
-  let nextChapter = CURRICULUM[0];
-  let chapterNumber = 1;
-  let sectionTitle = '';
-  let sectionDescription = '';
-  
-  if (nextSection) {
-    const chapter = CURRICULUM.find(c => c.id === nextSection.chapterId);
-    if (chapter) {
-      nextChapter = chapter;
-      chapterNumber = CURRICULUM.findIndex((c) => c.id === nextChapter.id) + 1;
-      const section = chapter.sections.find(s => s.id === nextSection.sectionId);
-      if (section) {
-        sectionTitle = section.title;
-        sectionDescription = section.description || '';
-      }
-    }
-  } else {
-    nextChapter = CURRICULUM[0];
-    chapterNumber = 1;
-    if (nextChapter.sections.length > 0) {
-      const firstSection = nextChapter.sections[0];
-      sectionTitle = firstSection.title;
-      sectionDescription = firstSection.description || '';
-    }
-  }
+  const loading = authLoading || profileLoading;
 
-  const handleStart = () => {
-    // Always start from the first section for new users
-    navigate(`/chapter/${CURRICULUM[0].id}/${CURRICULUM[0].sections[0].id}`);
-  };
-
-  const handleContinue = () => {
-    if (nextSection) {
-      navigate(`/chapter/${nextSection.chapterId}/${nextSection.sectionId}`);
-    } else if (nextChapter.sections.length > 0) {
-      navigate(`/chapter/${nextChapter.id}/${nextChapter.sections[0].id}`);
-    } else {
-      navigate(`/chapter/${nextChapter.id}`);
-    }
-  };
-
-  const handleScroll = (e: React.UIEvent<HTMLDivElement>) => {
-    const scrollPosition = e.currentTarget.scrollLeft;
-    const cardWidth = 340 + 12;
-    const index = Math.round(scrollPosition / cardWidth);
-    setActiveCarouselIndex(index);
-  };
-
-  const numberColors = [
-    '#D97757',
-    '#5B9BD5',
-    '#70AD47',
-    '#FFC000',
-    '#9966CC',
-    '#FF6B9D',
-    '#4ECDC4',
-    '#FFB347',
-    '#C77DFF',
-  ];
-
-  const isNewUser = progress === 0;
-  const isComplete = progress >= 100;
-
-  // First-time user experience
-  if (isNewUser) {
+  // Not authenticated - show login prompt
+  if (!loading && !isAuthenticated) {
     return (
       <div className="home">
         <div className="home__welcome">
           <div className="home__welcome-badge">
+            <Sparkles size={14} />
             <span>Welcome to Memento</span>
           </div>
           <h1 className="home__welcome-title">
-            Your Journey to<br />
-            <span className="home__welcome-highlight">Mental Wellness</span><br />
-            Starts Here
+            Your Daily Practice for
+            <br />
+            <span className="home__welcome-highlight">Mental Clarity</span>
           </h1>
           <p className="home__welcome-subtitle">
-            A science-backed program to build lasting productivity, 
-            emotional resilience, and inner peace — one step at a time.
+            5-minute daily sessions to understand your patterns, calm your mind,
+            and build lasting emotional resilience.
           </p>
-          
-          <div className="home__welcome-features">
-            <div className="home__feature">
-              <span className="home__feature-icon">🎧</span>
-              <span className="home__feature-text">Audio lessons you can listen anywhere</span>
-            </div>
-            <div className="home__feature">
-              <span className="home__feature-icon">📝</span>
-              <span className="home__feature-text">Practical exercises & reflections</span>
-            </div>
-            <div className="home__feature">
-              <span className="home__feature-icon">🎯</span>
-              <span className="home__feature-text">8 chapters of structured learning</span>
-            </div>
-          </div>
 
-          <button className="home__start-button" onClick={handleStart}>
-            <span>Begin Your Journey</span>
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z" />
-            </svg>
+          <button
+            className="home__login-button"
+            onClick={() => navigate("/auth/login")}
+          >
+            <LogIn size={18} />
+            Sign in to continue
           </button>
 
           <p className="home__welcome-note">
-            ~5 min to complete your first lesson
+            Use the email from your purchase to access your personalized
+            program.
           </p>
-        </div>
-
-        <div className="home__preview-section">
-          <h2 className="home__preview-title">What You'll Learn</h2>
-          <div className="home__preview-chapters">
-            {CURRICULUM.slice(0, 4).map((chapter, index) => (
-              <div key={chapter.id} className="home__preview-chapter">
-                <span 
-                  className="home__preview-number"
-                  style={{ color: numberColors[index] }}
-                >
-                  {index + 1}
-                </span>
-                <div className="home__preview-info">
-                  <h3 className="home__preview-chapter-title">{chapter.title}</h3>
-                  <p className="home__preview-chapter-desc">{chapter.description}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-          <button 
-            className="home__preview-more"
-            onClick={() => navigate('/overview')}
-          >
-            View all 8 chapters →
-          </button>
         </div>
       </div>
     );
   }
 
-  // Returning user experience
+  // Loading
+  if (loading) {
+    return (
+      <div className="home home--loading">
+        <div className="home__loading-spinner" />
+        <p>Loading your practice...</p>
+      </div>
+    );
+  }
+
+  // Authenticated but no profile yet (shouldn't happen normally)
+  if (!profile) {
+    return (
+      <div className="home">
+        <p>Setting up your profile...</p>
+      </div>
+    );
+  }
+
+  // New user - needs onboarding
+  if (sessionsCompleted === 0) {
+    return (
+      <div className="home">
+        <div className="home__onboarding-prompt">
+          <div className="home__welcome-badge">
+            <Sparkles size={14} />
+            <span>Let's get started</span>
+          </div>
+          <h1 className="home__welcome-title">
+            Discover Your
+            <br />
+            <span className="home__welcome-highlight">Thinking Pattern</span>
+          </h1>
+          <p className="home__welcome-subtitle">
+            Before diving into the chapters, let's uncover the mental pattern
+            that's been shaping how you see yourself and the world.
+          </p>
+
+          <button
+            className="home__start-button"
+            onClick={() => navigate("/onboarding")}
+          >
+            <Play size={18} />
+            <span>Discover My Pattern</span>
+          </button>
+
+          <p className="home__welcome-note">~2 minutes</p>
+        </div>
+      </div>
+    );
+  }
+
+  // Returning user - show chapters
+  const schema = schemaType ? SCHEMA_RESULTS[schemaType as SchemaType] : null;
+  const nextChapter = getNextIncompleteChapter();
+  const completedChapters = getCompletedChapterCount();
+
   return (
     <div className="home">
-      <div className="home__hero">
-        <h1 className="home__title">
-          {isComplete ? 'Journey Complete!' : 'Welcome Back'}
-        </h1>
-        <div className="home__progress">
-          <div className="home__progress-circle">
-            <svg className="home__progress-ring" viewBox="0 0 120 120">
-              <circle
-                className="home__progress-ring-background"
-                cx="60"
-                cy="60"
-                r="52"
-                fill="none"
-                stroke="rgba(255, 255, 255, 0.1)"
-                strokeWidth="10"
-              />
-              <circle
-                className="home__progress-ring-fill"
-                cx="60"
-                cy="60"
-                r="52"
-                fill="none"
-                stroke={isComplete ? "#63ff84" : "#FF6B35"}
-                strokeWidth="10"
-                strokeLinecap="round"
-                strokeDasharray={`${2 * Math.PI * 52}`}
-                strokeDashoffset={`${2 * Math.PI * 52 * (1 - progress / 100)}`}
-                transform="rotate(-90 60 60)"
-              />
-            </svg>
-            <div className="home__progress-content">
-              {isComplete ? (
-                <>
-                  <span className="home__progress-icon">🎉</span>
-                  <span className="home__progress-label">COMPLETE</span>
-                </>
-              ) : (
-                <>
-                  <span className="home__progress-number">{progress}%</span>
-                  <span className="home__progress-label">COMPLETE</span>
-                </>
-              )}
+      {/* Header with streak */}
+      <div className="home__header">
+        <div className="home__greeting">
+          <h1 className="home__greeting-text">Welcome back</h1>
+          <p className="home__greeting-sub">Continue your journey</p>
+        </div>
+        <StreakBadge streak={currentStreak} />
+      </div>
+
+      {/* Chapters Section - Main Hero */}
+      <div className="home__chapters">
+        <div className="home__section-header">
+          <h2 className="home__section-title">
+            <BookOpen size={18} />
+            Your Journey
+          </h2>
+          <span className="home__chapter-progress">
+            {completedChapters}/{CHAPTERS.length} completed
+          </span>
+        </div>
+
+        {/* Next Chapter CTA - if there's one to continue */}
+        {nextChapter && (
+          <div
+            className="home__chapter-hero"
+            onClick={() => navigate(nextChapter.route)}
+          >
+            <div className="home__chapter-hero-badge">
+              Chapter {nextChapter.number}
+            </div>
+            <h2 className="home__chapter-hero-title">{nextChapter.title}</h2>
+            <p className="home__chapter-hero-subtitle">{nextChapter.subtitle}</p>
+            <p className="home__chapter-hero-desc">{nextChapter.description}</p>
+            <div className="home__chapter-hero-footer">
+              <span className="home__chapter-duration">{nextChapter.duration}</span>
+              <button className="home__chapter-start-btn">
+                <Play size={16} />
+                {completedChapters === 0 ? "Start Chapter" : "Continue"}
+              </button>
             </div>
           </div>
-          {isComplete && (
-            <div className="home__completion-badge">
-              <span className="home__completion-badge-icon">✨</span>
-              <span className="home__completion-badge-text">New chapters coming soon!</span>
-            </div>
-          )}
-        </div>
-        <p className="home__subtitle">
-          {isComplete 
-            ? "Congratulations! You've completed all available content. Stay tuned for more!"
-            : "Continue building your mental wellness toolkit"
-          }
-        </p>
-      </div>
+        )}
 
-      {!isComplete && (
-        <div className="home__section">
-          <h2 className="home__section-title">Continue Learning</h2>
-          <Card className="home__continue-card clickable" onClick={handleContinue}>
-            <div className="home__continue-content">
-              <span className="home__chapter-label">CHAPTER {chapterNumber}</span>
-              <h3 className="home__continue-title">{sectionTitle || nextChapter.title}</h3>
-              <p className="home__continue-subtitle">{sectionDescription || nextChapter.description}</p>
-            </div>
-            <div className="home__play-button">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M8 5v14l11-7z" />
-              </svg>
-            </div>
-          </Card>
-        </div>
-      )}
+        {/* Chapter List */}
+        <div className="home__chapter-list">
+          {CHAPTERS.map((chapter) => {
+            const completed = isChapterCompleted(chapter);
+            const isCurrent = nextChapter?.id === chapter.id;
+            const isLocked = !completed && !isCurrent;
 
-      <div className="home__section">
-        <h2 className="home__section-title">Quick Actions</h2>
-        <div className="home__quick-actions">
-          <button 
-            className="home__quick-action"
-            onClick={() => navigate('/daily')}
-          >
-            <span className="home__quick-action-icon">📅</span>
-            <span className="home__quick-action-label">Daily Check-in</span>
-          </button>
-          <button 
-            className="home__quick-action"
-            onClick={() => navigate('/practices')}
-          >
-            <span className="home__quick-action-icon">🧘</span>
-            <span className="home__quick-action-label">Practices</span>
-          </button>
-          <button 
-            className="home__quick-action"
-            onClick={() => navigate('/overview')}
-          >
-            <span className="home__quick-action-icon">📚</span>
-            <span className="home__quick-action-label">All Chapters</span>
-          </button>
-        </div>
-      </div>
-
-      <div className="home__section">
-        <div className="home__section-header">
-          <h2 className="home__section-title">Your Progress</h2>
-          <button 
-            className="home__view-all"
-            onClick={() => navigate('/overview')}
-          >
-            View All
-          </button>
-        </div>
-        <div 
-          className="home__carousel"
-          ref={carouselRef}
-          onScroll={handleScroll}
-        >
-          {CURRICULUM.map((chapter, index) => {
-            const chapterProg = getChapterProgress(chapter.id);
-            const chapterNum = index + 1;
-            
             return (
-              <Card
+              <div
                 key={chapter.id}
-                className="home__carousel-card clickable"
-                onClick={() => navigate(`/chapter/${chapter.id}`)}
+                className={`home__chapter-card ${completed ? "completed" : ""} ${isCurrent ? "current" : ""} ${isLocked ? "locked" : ""}`}
+                onClick={() => !isLocked && navigate(chapter.route)}
               >
-                <div className="home__carousel-content">
-                  <span 
-                    className="home__carousel-number"
-                    style={{ color: numberColors[index % numberColors.length] }}
-                  >
-                    {chapterNum}
-                  </span>
-                  <h3 className="home__carousel-title">{chapter.title}</h3>
-                  <p className="home__carousel-progress">
-                    {chapterProg > 0 ? `${chapterProg}% complete` : 'Not started'}
-                  </p>
+                <div className="home__chapter-number">
+                  {completed ? (
+                    <CheckCircle size={20} className="home__chapter-check" />
+                  ) : isLocked ? (
+                    <Lock size={16} className="home__chapter-lock" />
+                  ) : (
+                    chapter.number
+                  )}
                 </div>
-                {chapterProg > 0 && (
-                  <div 
-                    className="home__carousel-dot"
-                    style={{ backgroundColor: numberColors[index % numberColors.length] }}
-                  />
-                )}
-              </Card>
+                <div className="home__chapter-info">
+                  <h3 className="home__chapter-title">{chapter.title}</h3>
+                  <p className="home__chapter-subtitle">{chapter.subtitle}</p>
+                </div>
+                <ChevronRight size={18} className="home__chapter-arrow" />
+              </div>
             );
           })}
         </div>
-        <div className="home__carousel-dots">
-          {CURRICULUM.map((_, index) => (
-            <div
-              key={index}
-              className={`home__carousel-dot-indicator ${
-                index === activeCarouselIndex ? 'active' : ''
-              }`}
-            />
-          ))}
+      </div>
+
+      {/* Your Schema Card (only after onboarding) */}
+      {schema && (
+        <div className="home__schema-card">
+          <span className="home__schema-label">Your Pattern</span>
+          <h3 className="home__schema-title">{schema.title}</h3>
+          <p className="home__schema-tagline">{schema.tagline}</p>
+        </div>
+      )}
+
+      {/* Progress Stats */}
+      <div className="home__stats">
+        <div className="home__stat">
+          <span className="home__stat-value">{completedChapters}/{CHAPTERS.length}</span>
+          <span className="home__stat-label">Chapters</span>
+        </div>
+        <div className="home__stat">
+          <span className="home__stat-value">{currentStreak}</span>
+          <span className="home__stat-label">Day Streak</span>
         </div>
       </div>
     </div>

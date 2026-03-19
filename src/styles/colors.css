@@ -1,21 +1,28 @@
 :root {
-  --primary: #D97757;
-  --primary-dark: #B85A3A;
-  --primary-light: #F4A582;
-  --accent: #E8B47F;
-  --dark-bg: #0D0D0D;
-  --dark-card: #1A1A1A;
-  --dark-card-light: #252525;
-  --medium-gray: #3A3A3A;
-  --light-gray: #505050;
-  --background: #0D0D0D;
-  --foreground: #F5F5F5;
+  /* === PRIMARY ACCENT (Sage Green - matches funnel) === */
+  --primary: #2D9D78;
+  --primary-dark: #238563;
+  --primary-light: #3DB88F;
+  --accent: #2D9D78;
+
+  /* === BACKGROUNDS (Light theme) === */
+  --dark-bg: #FAFBFC;           /* Legacy name - now light */
+  --dark-card: #FFFFFF;         /* Legacy name - now white */
+  --dark-card-light: #F4F6F8;   /* Legacy name - now subtle gray */
+  --medium-gray: #E5E7EB;
+  --light-gray: #D1D5DB;
+  --background: #FAFBFC;
+  --foreground: #1A1D21;
   --white: #FFFFFF;
-  --border: #2A2A2A;
-  --text-secondary: #A0A0A0;
-  --text-muted: #6B6B6B;
-  --success: #4A9B7F;
-  --error: #C55A5A;
-  --warning: #D9A557;
+  --border: #E5E7EB;
+
+  /* === TEXT === */
+  --text-secondary: #4A5568;
+  --text-muted: #718096;
+
+  /* === SEMANTIC === */
+  --success: #22C55E;
+  --error: #EF4444;
+  --warning: #F59E0B;
 }
 

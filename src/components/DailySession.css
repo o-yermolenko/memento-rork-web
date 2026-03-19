@@ -1,0 +1,61 @@
+.daily-session {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--background);
+}
+
+.daily-session-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  background: var(--dark-card);
+  border-bottom: 1px solid var(--border);
+}
+
+.daily-session-day {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--primary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.daily-session-mood {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.daily-session-content {
+  flex: 1;
+  padding: 1.5rem;
+  overflow-y: auto;
+}
+
+.daily-session-footer {
+  padding: 1rem 1.5rem;
+  background: var(--dark-card);
+  border-top: 1px solid var(--border);
+}
+
+.daily-session-complete-btn {
+  width: 100%;
+  padding: 0.875rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: white;
+  background: var(--success);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.daily-session-complete-btn:hover {
+  background: #3d8a6c;
+}
+
+.daily-session-complete-btn:active {
+  transform: scale(0.98);
+}

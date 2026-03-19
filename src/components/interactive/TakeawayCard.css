@@ -1,0 +1,83 @@
+.takeaway-card {
+  background: linear-gradient(135deg, var(--dark-card, #1f2937) 0%, var(--background, #111827) 100%);
+  border: 1px solid var(--border, #374151);
+  border-radius: 16px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.takeaway-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.takeaway-icon {
+  color: var(--primary, #3b82f6);
+}
+
+.takeaway-title {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--primary, #3b82f6);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.takeaway-quote {
+  font-size: 1.25rem;
+  font-style: italic;
+  color: var(--foreground, #f9fafb);
+  line-height: 1.6;
+  margin: 0 0 1.5rem 0;
+  padding: 1rem;
+  background: rgba(59, 130, 246, 0.1);
+  border-left: 3px solid var(--primary, #3b82f6);
+  border-radius: 0 8px 8px 0;
+}
+
+.takeaway-learnings {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.takeaway-learning {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+}
+
+.takeaway-learning svg {
+  color: var(--success, #10b981);
+  margin-top: 0.125rem;
+  flex-shrink: 0;
+}
+
+.takeaway-learning-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted, #6b7280);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.25rem;
+}
+
+.takeaway-learning-text {
+  font-size: 0.9375rem;
+  color: var(--text-secondary, #9ca3af);
+  margin: 0;
+  line-height: 1.4;
+}
+
+.takeaway-hint {
+  font-size: 0.75rem;
+  color: var(--text-muted, #6b7280);
+  text-align: center;
+  margin: 0;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border, #374151);
+}

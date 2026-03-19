@@ -1,0 +1,113 @@
+.checkin {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: var(--background);
+}
+
+.checkin-card {
+  max-width: 440px;
+  width: 100%;
+  background: var(--dark-card);
+  border-radius: 16px;
+  padding: 2rem;
+  text-align: center;
+  animation: fadeIn 0.4s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.checkin-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--foreground);
+  margin-bottom: 0.5rem;
+}
+
+.checkin-subtitle {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+}
+
+.checkin-options {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.checkin-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem 0.75rem;
+  background: var(--dark-card-light);
+  border: 2px solid transparent;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-width: 64px;
+}
+
+.checkin-option:hover {
+  background: var(--medium-gray);
+}
+
+.checkin-option.selected {
+  border-color: var(--primary);
+  background: rgba(45, 157, 120, 0.1);
+}
+
+.checkin-emoji {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.checkin-label {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.checkin-option.selected .checkin-label {
+  color: var(--primary-light);
+}
+
+.checkin-button {
+  width: 100%;
+  padding: 0.875rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: white;
+  background: var(--primary);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s, opacity 0.2s;
+}
+
+.checkin-button:hover:not(:disabled) {
+  background: var(--primary-dark);
+}
+
+.checkin-button:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.checkin-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

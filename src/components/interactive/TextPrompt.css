@@ -1,0 +1,66 @@
+.text-prompt {
+  margin-bottom: 1.5rem;
+}
+
+.text-prompt-label {
+  display: block;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--foreground, #f9fafb);
+  margin-bottom: 0.5rem;
+}
+
+.text-prompt-helper {
+  font-size: 0.875rem;
+  color: var(--text-secondary, #9ca3af);
+  margin-bottom: 0.75rem;
+  line-height: 1.5;
+}
+
+.text-prompt-input {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--foreground, #f9fafb);
+  background: var(--dark-card, #1f2937);
+  border: 1px solid var(--border, #374151);
+  border-radius: 12px;
+  resize: vertical;
+  min-height: 120px;
+  font-family: inherit;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.text-prompt-input::placeholder {
+  color: var(--text-muted, #6b7280);
+}
+
+.text-prompt-input:focus {
+  outline: none;
+  border-color: var(--primary, #3b82f6);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.text-prompt-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.5rem;
+  padding: 0 0.25rem;
+}
+
+.text-prompt-count {
+  font-size: 0.75rem;
+  color: var(--text-muted, #6b7280);
+}
+
+.text-prompt-count.valid {
+  color: var(--success, #10b981);
+}
+
+.text-prompt-check {
+  font-size: 0.75rem;
+  color: var(--success, #10b981);
+  font-weight: 500;
+}

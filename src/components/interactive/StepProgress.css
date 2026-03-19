@@ -1,0 +1,36 @@
+.step-progress {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.step-progress-dots {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.step-progress-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--border, #374151);
+  transition: all 0.2s ease;
+}
+
+.step-progress-dot.completed {
+  background: var(--success, #10b981);
+}
+
+.step-progress-dot.active {
+  background: var(--primary, #3b82f6);
+  transform: scale(1.3);
+}
+
+.step-progress-text {
+  font-size: 0.75rem;
+  color: var(--text-muted, #6b7280);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}

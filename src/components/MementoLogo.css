@@ -1,0 +1,26 @@
+.memento-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.memento-logo:hover {
+  opacity: 0.8;
+}
+
+.memento-logo-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--primary);
+  box-shadow: 0 0 8px rgba(45, 157, 120, 0.5);
+}
+
+.memento-logo-text {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--foreground);
+  letter-spacing: 2px;
+}

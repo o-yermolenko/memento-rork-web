@@ -1,0 +1,193 @@
+.interactive-chapter {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--background);
+  padding: 1.5rem;
+}
+
+/* Logo - always visible, links to home */
+.interactive-chapter-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  margin-bottom: 1.5rem;
+  transition: opacity 0.2s;
+}
+
+.interactive-chapter-logo:hover {
+  opacity: 0.8;
+}
+
+.interactive-chapter-logo-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--primary);
+  box-shadow: 0 0 8px rgba(45, 157, 120, 0.5);
+}
+
+.interactive-chapter-logo-text {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--foreground);
+  letter-spacing: 2px;
+}
+
+.interactive-chapter-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.interactive-chapter-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--foreground);
+  margin: 0;
+}
+
+.interactive-chapter-content {
+  flex: 1;
+  max-width: 600px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.interactive-chapter-footer {
+  padding: 1.5rem 0;
+  max-width: 600px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.interactive-chapter-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 1rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: white;
+  background: var(--primary);
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.2s, opacity 0.2s, transform 0.1s;
+}
+
+.interactive-chapter-btn:hover:not(.disabled) {
+  background: var(--primary-dark);
+}
+
+.interactive-chapter-btn:active:not(.disabled) {
+  transform: scale(0.98);
+}
+
+.interactive-chapter-btn.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Step content styling */
+.step-content {
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.step-content h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--foreground);
+  margin: 0 0 1rem 0;
+}
+
+.step-content p {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin: 0 0 1rem 0;
+}
+
+.step-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* Framework steps visual */
+.framework-steps {
+  display: flex;
+  gap: 0.5rem;
+  margin: 1.5rem 0;
+  flex-wrap: wrap;
+}
+
+.framework-step {
+  flex: 1;
+  min-width: 70px;
+  padding: 1rem 0.5rem;
+  background: var(--dark-card);
+  border-radius: 12px;
+  text-align: center;
+}
+
+.framework-step-number {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 0.25rem;
+}
+
+.framework-step-title {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--foreground);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.framework-step-desc {
+  display: block;
+  font-size: 0.6875rem;
+  color: var(--text-muted);
+  margin-top: 0.25rem;
+}
+
+/* Highlighted user thought */
+.user-thought-display {
+  background: var(--dark-card);
+  border-left: 3px solid var(--warning);
+  border-radius: 0 8px 8px 0;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.user-thought-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
+}
+
+.user-thought-text {
+  font-size: 1rem;
+  color: var(--foreground);
+  font-style: italic;
+  margin: 0;
+}

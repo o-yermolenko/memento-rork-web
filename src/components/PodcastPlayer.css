@@ -91,12 +91,12 @@
   cursor: pointer;
   transition: all 0.2s ease;
   flex-shrink: 0;
-  box-shadow: 0 4px 12px rgba(217, 119, 87, 0.3);
+  box-shadow: 0 4px 12px rgba(45, 157, 120, 0.3);
 }
 
 .podcast-player__play-btn:hover:not(.podcast-player__play-btn--disabled) {
   transform: scale(1.05);
-  box-shadow: 0 6px 16px rgba(217, 119, 87, 0.4);
+  box-shadow: 0 6px 16px rgba(45, 157, 120, 0.4);
 }
 
 .podcast-player__play-btn:active:not(.podcast-player__play-btn--disabled) {

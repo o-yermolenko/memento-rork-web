@@ -194,7 +194,7 @@
 .form-textarea:focus {
   outline: none;
   border-color: var(--primary);
-  box-shadow: 0 0 0 3px rgba(217, 119, 87, 0.15);
+  box-shadow: 0 0 0 3px rgba(45, 157, 120, 0.15);
 }
 
 /* Commitment Section (used at end of sections) */
@@ -231,7 +231,7 @@
 .commitment-input:focus {
   outline: none;
   border-color: var(--primary);
-  box-shadow: 0 0 0 3px rgba(217, 119, 87, 0.15);
+  box-shadow: 0 0 0 3px rgba(45, 157, 120, 0.15);
 }
 
 /* Responsive adjustments */
